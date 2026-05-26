@@ -1,0 +1,144 @@
+[0.029s] Invoking command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ultrasonic_distance': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ros_serial2wifi:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs:/opt/ros/humble /usr/bin/cmake --build /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ultrasonic_distance -- -j4 -l4
+[0.155s] [  3%] Built target ultrasonic_distance__cpp
+[0.204s] [ 12%] Built target ultrasonic_distance__rosidl_generator_c
+[0.274s] [ 12%] Built target ament_cmake_python_copy_ultrasonic_distance
+[0.286s] [ 22%] Built target ultrasonic_distance__rosidl_typesupport_cpp
+[0.311s] [ 32%] Built target ultrasonic_distance__rosidl_typesupport_fastrtps_cpp
+[0.350s] [ 41%] Built target ultrasonic_distance__rosidl_typesupport_introspection_cpp
+[0.379s] [ 51%] Built target ultrasonic_distance__rosidl_typesupport_fastrtps_c
+[0.403s] [ 61%] Built target ultrasonic_distance__rosidl_typesupport_introspection_c
+[0.416s] [ 70%] Built target ultrasonic_distance__rosidl_typesupport_c
+[0.472s] [ 70%] Built target ultrasonic_distance
+[0.544s] [ 74%] Built target ultrasonic_distance__py
+[0.649s] [ 80%] Built target ultrasonic_distance__rosidl_generator_py
+[0.741s] [ 87%] Built target ultrasonic_distance__rosidl_typesupport_fastrtps_c__pyext
+[0.753s] [ 93%] Built target ultrasonic_distance__rosidl_typesupport_c__pyext
+[0.772s] [100%] Built target ultrasonic_distance__rosidl_typesupport_introspection_c__pyext
+[1.077s] running egg_info
+[1.079s] writing ultrasonic_distance.egg-info/PKG-INFO
+[1.081s] writing dependency_links to ultrasonic_distance.egg-info/dependency_links.txt
+[1.083s] writing top-level names to ultrasonic_distance.egg-info/top_level.txt
+[1.087s] reading manifest file 'ultrasonic_distance.egg-info/SOURCES.txt'
+[1.088s] writing manifest file 'ultrasonic_distance.egg-info/SOURCES.txt'
+[1.170s] [100%] Built target ament_cmake_python_build_ultrasonic_distance_egg
+[1.206s] Invoked command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ultrasonic_distance' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ros_serial2wifi:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs:/opt/ros/humble /usr/bin/cmake --build /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ultrasonic_distance -- -j4 -l4
+[1.211s] Invoking command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ultrasonic_distance': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ros_serial2wifi:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs:/opt/ros/humble /usr/bin/cmake --install /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ultrasonic_distance
+[1.233s] -- Install configuration: ""
+[1.233s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ament_index/resource_index/rosidl_interfaces/ultrasonic_distance
+[1.233s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance
+[1.233s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg
+[1.233s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/distancemessage.h
+[1.234s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/rosidl_generator_c__visibility_control.h
+[1.234s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/detail
+[1.234s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/detail/distancemessage__type_support.h
+[1.234s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/detail/distancemessage__struct.h
+[1.241s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/detail/distancemessage__functions.h
+[1.241s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/detail/distancemessage__functions.c
+[1.241s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/environment/library_path.sh
+[1.241s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/environment/library_path.dsv
+[1.241s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/lib/libultrasonic_distance__rosidl_generator_c.so
+[1.241s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance
+[1.241s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg
+[1.241s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/detail
+[1.241s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/detail/distancemessage__rosidl_typesupport_fastrtps_c.h
+[1.241s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.241s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/lib/libultrasonic_distance__rosidl_typesupport_fastrtps_c.so
+[1.241s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance
+[1.241s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg
+[1.241s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/detail
+[1.241s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/detail/distancemessage__rosidl_typesupport_introspection_c.h
+[1.242s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/detail/distancemessage__type_support.c
+[1.242s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.242s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/lib/libultrasonic_distance__rosidl_typesupport_introspection_c.so
+[1.242s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/lib/libultrasonic_distance__rosidl_typesupport_c.so
+[1.242s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance
+[1.242s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg
+[1.242s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/distancemessage.hpp
+[1.242s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.242s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/detail
+[1.242s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/detail/distancemessage__struct.hpp
+[1.242s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/detail/distancemessage__traits.hpp
+[1.242s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/detail/distancemessage__builder.hpp
+[1.242s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/detail/distancemessage__type_support.hpp
+[1.242s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance
+[1.242s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg
+[1.242s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/detail
+[1.242s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/detail/distancemessage__rosidl_typesupport_fastrtps_cpp.hpp
+[1.242s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/detail/dds_fastrtps
+[1.242s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.242s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/lib/libultrasonic_distance__rosidl_typesupport_fastrtps_cpp.so
+[1.242s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance
+[1.242s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg
+[1.242s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/detail
+[1.242s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/detail/distancemessage__rosidl_typesupport_introspection_cpp.hpp
+[1.242s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/include/ultrasonic_distance/ultrasonic_distance/msg/detail/distancemessage__type_support.cpp
+[1.243s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/lib/libultrasonic_distance__rosidl_typesupport_introspection_cpp.so
+[1.243s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/lib/libultrasonic_distance__rosidl_typesupport_cpp.so
+[1.243s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/environment/pythonpath.sh
+[1.243s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/environment/pythonpath.dsv
+[1.243s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages/ultrasonic_distance-0.0.0-py3.10.egg-info
+[1.243s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages/ultrasonic_distance-0.0.0-py3.10.egg-info/SOURCES.txt
+[1.250s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages/ultrasonic_distance-0.0.0-py3.10.egg-info/PKG-INFO
+[1.250s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages/ultrasonic_distance-0.0.0-py3.10.egg-info/top_level.txt
+[1.250s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages/ultrasonic_distance-0.0.0-py3.10.egg-info/dependency_links.txt
+[1.250s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages/ultrasonic_distance
+[1.250s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages/ultrasonic_distance/msg
+[1.250s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages/ultrasonic_distance/msg/_distancemessage.py
+[1.250s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages/ultrasonic_distance/msg/__init__.py
+[1.250s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages/ultrasonic_distance/msg/_distancemessage_s.c
+[1.250s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages/ultrasonic_distance/_ultrasonic_distance_s.ep.rosidl_typesupport_c.c
+[1.251s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages/ultrasonic_distance/ultrasonic_distance_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.251s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages/ultrasonic_distance/_ultrasonic_distance_s.ep.rosidl_typesupport_introspection_c.c
+[1.251s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages/ultrasonic_distance/ultrasonic_distance_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.251s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages/ultrasonic_distance/ultrasonic_distance_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.251s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages/ultrasonic_distance/libultrasonic_distance__rosidl_generator_py.so
+[1.251s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages/ultrasonic_distance/__init__.py
+[1.251s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages/ultrasonic_distance/_ultrasonic_distance_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.298s] Listing '/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages/ultrasonic_distance'...
+[1.299s] Listing '/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages/ultrasonic_distance/msg'...
+[1.303s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages/ultrasonic_distance/ultrasonic_distance_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.308s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages/ultrasonic_distance/ultrasonic_distance_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.309s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages/ultrasonic_distance/ultrasonic_distance_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.309s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/lib/libultrasonic_distance__rosidl_generator_py.so
+[1.309s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/msg/Distancemessage.idl
+[1.309s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/msg/Distancemessage.msg
+[1.310s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ament_index/resource_index/package_run_dependencies/ultrasonic_distance
+[1.311s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ament_index/resource_index/parent_prefix_path/ultrasonic_distance
+[1.311s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/environment/ament_prefix_path.sh
+[1.311s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/environment/ament_prefix_path.dsv
+[1.311s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/environment/path.sh
+[1.311s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/environment/path.dsv
+[1.311s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/local_setup.bash
+[1.311s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/local_setup.sh
+[1.311s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/local_setup.zsh
+[1.311s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/local_setup.dsv
+[1.311s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/package.dsv
+[1.311s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ament_index/resource_index/packages/ultrasonic_distance
+[1.311s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/export_ultrasonic_distance__rosidl_generator_cExport.cmake
+[1.311s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/export_ultrasonic_distance__rosidl_generator_cExport-noconfig.cmake
+[1.311s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/export_ultrasonic_distance__rosidl_typesupport_fastrtps_cExport.cmake
+[1.311s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/export_ultrasonic_distance__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.312s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/ultrasonic_distance__rosidl_typesupport_introspection_cExport.cmake
+[1.315s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/ultrasonic_distance__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.319s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/ultrasonic_distance__rosidl_typesupport_cExport.cmake
+[1.319s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/ultrasonic_distance__rosidl_typesupport_cExport-noconfig.cmake
+[1.319s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/export_ultrasonic_distance__rosidl_generator_cppExport.cmake
+[1.319s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/export_ultrasonic_distance__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.319s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/export_ultrasonic_distance__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.319s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/ultrasonic_distance__rosidl_typesupport_introspection_cppExport.cmake
+[1.319s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/ultrasonic_distance__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.319s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/ultrasonic_distance__rosidl_typesupport_cppExport.cmake
+[1.319s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/ultrasonic_distance__rosidl_typesupport_cppExport-noconfig.cmake
+[1.320s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/export_ultrasonic_distance__rosidl_generator_pyExport.cmake
+[1.320s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/export_ultrasonic_distance__rosidl_generator_pyExport-noconfig.cmake
+[1.320s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/rosidl_cmake-extras.cmake
+[1.320s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.320s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.320s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/ament_cmake_export_libraries-extras.cmake
+[1.320s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/ament_cmake_export_targets-extras.cmake
+[1.320s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.320s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.320s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/ultrasonic_distanceConfig.cmake
+[1.320s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/cmake/ultrasonic_distanceConfig-version.cmake
+[1.320s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/share/ultrasonic_distance/package.xml
+[1.387s] Invoked command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ultrasonic_distance' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ros_serial2wifi:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs:/opt/ros/humble /usr/bin/cmake --install /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ultrasonic_distance

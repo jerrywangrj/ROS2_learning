@@ -1,0 +1,41 @@
+[0.637s] Invoking command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ros_serial2wifi': PYTHONPATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ros_serial2wifi/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ros_serial2wifi/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ros_serial2wifi build --build-base /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ros_serial2wifi/build install --record /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ros_serial2wifi/install.log --single-version-externally-managed install_data
+[0.878s] running egg_info
+[0.879s] creating ../../build/ros_serial2wifi/ros_serial2wifi.egg-info
+[0.879s] writing ../../build/ros_serial2wifi/ros_serial2wifi.egg-info/PKG-INFO
+[0.880s] writing dependency_links to ../../build/ros_serial2wifi/ros_serial2wifi.egg-info/dependency_links.txt
+[0.880s] writing entry points to ../../build/ros_serial2wifi/ros_serial2wifi.egg-info/entry_points.txt
+[0.881s] writing requirements to ../../build/ros_serial2wifi/ros_serial2wifi.egg-info/requires.txt
+[0.881s] writing top-level names to ../../build/ros_serial2wifi/ros_serial2wifi.egg-info/top_level.txt
+[0.882s] writing manifest file '../../build/ros_serial2wifi/ros_serial2wifi.egg-info/SOURCES.txt'
+[0.883s] reading manifest file '../../build/ros_serial2wifi/ros_serial2wifi.egg-info/SOURCES.txt'
+[0.884s] writing manifest file '../../build/ros_serial2wifi/ros_serial2wifi.egg-info/SOURCES.txt'
+[0.884s] running build
+[0.884s] running build_py
+[0.885s] creating /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ros_serial2wifi/build
+[0.885s] creating /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ros_serial2wifi/build/lib
+[0.885s] creating /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ros_serial2wifi/build/lib/ros_serial2wifi
+[0.885s] copying ros_serial2wifi/udpserver.py -> /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ros_serial2wifi/build/lib/ros_serial2wifi
+[0.885s] copying ros_serial2wifi/tcpserver.py -> /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ros_serial2wifi/build/lib/ros_serial2wifi
+[0.885s] copying ros_serial2wifi/__init__.py -> /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ros_serial2wifi/build/lib/ros_serial2wifi
+[0.885s] running install
+[0.886s] running install_lib
+[0.886s] creating /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ros_serial2wifi/lib/python3.10/site-packages/ros_serial2wifi
+[0.887s] copying /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ros_serial2wifi/build/lib/ros_serial2wifi/udpserver.py -> /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ros_serial2wifi/lib/python3.10/site-packages/ros_serial2wifi
+[0.887s] copying /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ros_serial2wifi/build/lib/ros_serial2wifi/tcpserver.py -> /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ros_serial2wifi/lib/python3.10/site-packages/ros_serial2wifi
+[0.887s] copying /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ros_serial2wifi/build/lib/ros_serial2wifi/__init__.py -> /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ros_serial2wifi/lib/python3.10/site-packages/ros_serial2wifi
+[0.887s] byte-compiling /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ros_serial2wifi/lib/python3.10/site-packages/ros_serial2wifi/udpserver.py to udpserver.cpython-310.pyc
+[0.888s] byte-compiling /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ros_serial2wifi/lib/python3.10/site-packages/ros_serial2wifi/tcpserver.py to tcpserver.cpython-310.pyc
+[0.889s] byte-compiling /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ros_serial2wifi/lib/python3.10/site-packages/ros_serial2wifi/__init__.py to __init__.cpython-310.pyc
+[0.889s] running install_data
+[0.889s] creating /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ros_serial2wifi/share/ament_index
+[0.889s] creating /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ros_serial2wifi/share/ament_index/resource_index
+[0.890s] creating /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ros_serial2wifi/share/ament_index/resource_index/packages
+[0.890s] copying resource/ros_serial2wifi -> /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ros_serial2wifi/share/ament_index/resource_index/packages
+[0.890s] copying package.xml -> /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ros_serial2wifi/share/ros_serial2wifi
+[0.891s] running install_egg_info
+[0.895s] Copying ../../build/ros_serial2wifi/ros_serial2wifi.egg-info to /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ros_serial2wifi/lib/python3.10/site-packages/ros_serial2wifi-0.0.0-py3.10.egg-info
+[0.895s] running install_scripts
+[0.911s] Installing tcp_server script to /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ros_serial2wifi/lib/ros_serial2wifi
+[0.912s] Installing udp_server script to /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ros_serial2wifi/lib/ros_serial2wifi
+[0.912s] writing list of installed files to '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ros_serial2wifi/install.log'
+[0.952s] Invoked command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ros_serial2wifi' returned '0': PYTHONPATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ros_serial2wifi/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ros_serial2wifi/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ros_serial2wifi build --build-base /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ros_serial2wifi/build install --record /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ros_serial2wifi/install.log --single-version-externally-managed install_data

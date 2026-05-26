@@ -1,0 +1,16 @@
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_description/share/mybot_description/urdf/mybot.urdf
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_description/share/ament_index/resource_index/package_run_dependencies/mybot_description
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_description/share/ament_index/resource_index/parent_prefix_path/mybot_description
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_description/share/mybot_description/environment/ament_prefix_path.sh
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_description/share/mybot_description/environment/ament_prefix_path.dsv
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_description/share/mybot_description/environment/path.sh
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_description/share/mybot_description/environment/path.dsv
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_description/share/mybot_description/local_setup.bash
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_description/share/mybot_description/local_setup.sh
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_description/share/mybot_description/local_setup.zsh
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_description/share/mybot_description/local_setup.dsv
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_description/share/mybot_description/package.dsv
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_description/share/ament_index/resource_index/packages/mybot_description
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_description/share/mybot_description/cmake/mybot_descriptionConfig.cmake
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_description/share/mybot_description/cmake/mybot_descriptionConfig-version.cmake
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_description/share/mybot_description/package.xml

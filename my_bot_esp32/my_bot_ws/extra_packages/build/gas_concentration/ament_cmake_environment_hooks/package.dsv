@@ -1,0 +1,4 @@
+source;share/gas_concentration/local_setup.bash
+source;share/gas_concentration/local_setup.dsv
+source;share/gas_concentration/local_setup.sh
+source;share/gas_concentration/local_setup.zsh

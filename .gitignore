@@ -1,0 +1,7 @@
+my_bot_pc/my_bot_ws/build/
+my_bot_pc/my_bot_ws/install/
+my_bot_pc/my_bot_ws/log/
+.git
+build/
+install/
+log/

@@ -1,0 +1,11 @@
+source;share/ultrasonic_distance/hook/cmake_prefix_path.ps1
+source;share/ultrasonic_distance/hook/cmake_prefix_path.dsv
+source;share/ultrasonic_distance/hook/cmake_prefix_path.sh
+source;share/ultrasonic_distance/hook/ld_library_path_lib.ps1
+source;share/ultrasonic_distance/hook/ld_library_path_lib.dsv
+source;share/ultrasonic_distance/hook/ld_library_path_lib.sh
+source;share/ultrasonic_distance/local_setup.bash
+source;share/ultrasonic_distance/local_setup.dsv
+source;share/ultrasonic_distance/local_setup.ps1
+source;share/ultrasonic_distance/local_setup.sh
+source;share/ultrasonic_distance/local_setup.zsh

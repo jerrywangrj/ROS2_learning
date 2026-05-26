@@ -1,0 +1,2 @@
+Invoking command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2 -- -j4 -l4
+Invoked command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2 -- -j4 -l4

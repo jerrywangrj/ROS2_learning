@@ -1,0 +1,204 @@
+[0.026s] Invoking command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ydlidar': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ydlidar -- -j4 -l4
+[0.194s] [  8%] Built target ydlidar_client
+[0.226s] [ 12%] [32mBuilding CXX object CMakeFiles/ydlidar_node.dir/src/ydlidar_node.cpp.o[0m
+[1.245s] In file included from [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/base/v8stdint.h:142[m[K,
+[1.245s]                  from [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:4[m[K,
+[1.246s]                  from [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/src/CYdLidar.h:48[m[K,
+[1.246s]                  from [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/src/ydlidar_node.cpp:16[m[K:
+[1.246s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/base/ydlidar.h:[m[K In function ‘[01m[Kbool ydlidar::core::base::fileExists(const string&)[m[K’:
+[1.246s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/base/ydlidar.h:183:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::st_ino[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[1.246s]   183 |   struct stat info = {0[01;35m[K}[m[K;
+[1.246s]       |                        [01;35m[K^[m[K
+[1.246s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/base/ydlidar.h:183:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::st_nlink[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[1.246s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/base/ydlidar.h:183:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::st_mode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[1.246s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/base/ydlidar.h:183:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::st_uid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[1.246s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/base/ydlidar.h:183:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::st_gid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[1.246s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/base/ydlidar.h:183:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::__pad0[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[1.246s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/base/ydlidar.h:183:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::st_rdev[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[1.246s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/base/ydlidar.h:183:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::st_size[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[1.246s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/base/ydlidar.h:183:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::st_blksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[1.246s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/base/ydlidar.h:183:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::st_blocks[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[1.246s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/base/ydlidar.h:183:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::st_atim[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[1.249s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/base/ydlidar.h:183:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::st_mtim[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[1.249s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/base/ydlidar.h:183:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::st_ctim[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[1.249s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/base/ydlidar.h:183:24:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kstat::__glibc_reserved[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[1.249s] In file included from [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:5[m[K,
+[1.249s]                  from [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/src/CYdLidar.h:48[m[K,
+[1.249s]                  from [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/src/ydlidar_node.cpp:16[m[K:
+[1.249s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/base/thread.h:[m[K In static member function ‘[01m[Kstatic ydlidar::core::base::Thread ydlidar::core::base::Thread::createThread(thread_proc_t, void*)[m[K’:
+[1.249s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/base/thread.h:54:42:[m[K [01;35m[Kwarning: [m[Kcast between incompatible function types from ‘[01m[Kthread_proc_t[m[K’ {aka ‘[01m[Klong unsigned int (*)(void*)[m[K’} to ‘[01m[Kvoid* (*)(void*)[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wcast-function-type-Wcast-function-type]8;;[m[K]
+[1.249s]    54 |                                    NULL, [01;35m[K(void *(*)(void *))proc[m[K,
+[1.249s]       |                                          [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.259s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/base/thread.h:[m[K In member function ‘[01m[Kint ydlidar::core::base::Thread::join(long unsigned int)[m[K’:
+[1.259s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/base/thread.h:135:46:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%X[m[K’ expects argument of type ‘[01m[Kunsigned int[m[K’, but argument 2 has type ‘[01m[K_size_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[1.259s]   135 |           printf("[YDLIDAR DEBUG] Thread [0x[01;35m[K%X[m[K] ready to cancel[%d]\n", [32m[K_handle[m[K, s);
+[1.259s]       |                                             [01;35m[K~^[m[K                          [32m[K~~~~~~~[m[K
+[1.259s]       |                                              [01;35m[K|[m[K                          [32m[K|[m[K
+[1.259s]       |                                              [01;35m[Kunsigned int[m[K               [32m[K_size_t {aka long unsigned int}[m[K
+[1.259s]       |                                             [32m[K%lX[m[K
+[1.259s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/base/thread.h:137:46:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%X[m[K’ expects argument of type ‘[01m[Kunsigned int[m[K’, but argument 2 has type ‘[01m[K_size_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[1.260s]   137 |           printf("[YDLIDAR DEBUG] Thread [0x[01;35m[K%X[m[K] ready to cancel[%d] time[%u]\n",
+[1.260s]       |                                             [01;35m[K~^[m[K
+[1.260s]       |                                              [01;35m[K|[m[K
+[1.260s]       |                                              [01;35m[Kunsigned int[m[K
+[1.260s]       |                                             [32m[K%lX[m[K
+[1.260s]   138 |             [32m[K_handle[m[K, s, getms() - t);
+[1.260s]       |             [32m[K~~~~~~~[m[K                           
+[1.260s]       |             [32m[K|[m[K
+[1.260s]       |             [32m[K_size_t {aka long unsigned int}[m[K
+[1.260s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/base/thread.h:141:42:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%X[m[K’ expects argument of type ‘[01m[Kunsigned int[m[K’, but argument 2 has type ‘[01m[K_size_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[1.260s]   141 |             printf("[YDLIDAR] Thread [0x[01;35m[K%X[m[K] has been canceled in other thread\n", [32m[K_handle[m[K);
+[1.260s]       |                                         [01;35m[K~^[m[K                                        [32m[K~~~~~~~[m[K
+[1.260s]       |                                          [01;35m[K|[m[K                                        [32m[K|[m[K
+[1.260s]       |                                          [01;35m[Kunsigned int[m[K                             [32m[K_size_t {aka long unsigned int}[m[K
+[1.260s]       |                                         [32m[K%lX[m[K
+[1.260s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/base/thread.h:146:74:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%X[m[K’ expects argument of type ‘[01m[Kunsigned int[m[K’, but argument 3 has type ‘[01m[K_size_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[1.260s]   146 |             fprintf(stderr, "[YDLIDAR] An error occurred while thread[0x[01;35m[K%X[m[K] cancelled!\n", [32m[K_handle[m[K);
+[1.260s]       |                                                                         [01;35m[K~^[m[K                 [32m[K~~~~~~~[m[K
+[1.260s]       |                                                                          [01;35m[K|[m[K                 [32m[K|[m[K
+[1.260s]       |                                                                          [01;35m[Kunsigned int[m[K      [32m[K_size_t {aka long unsigned int}[m[K
+[1.260s]       |                                                                         [32m[K%lX[m[K
+[1.260s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/base/thread.h:150:40:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%X[m[K’ expects argument of type ‘[01m[Kunsigned int[m[K’, but argument 2 has type ‘[01m[K_size_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[1.261s]   150 |           printf("[YDLIDAR] Thread [0x[01;35m[K%X[m[K] has been canceled\n", [32m[K_handle[m[K);
+[1.261s]       |                                       [01;35m[K~^[m[K                        [32m[K~~~~~~~[m[K
+[1.261s]       |                                        [01;35m[K|[m[K                        [32m[K|[m[K
+[1.261s]       |                                        [01;35m[Kunsigned int[m[K             [32m[K_size_t {aka long unsigned int}[m[K
+[1.261s]       |                                       [32m[K%lX[m[K
+[1.418s] In file included from [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:8[m[K,
+[1.418s]                  from [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/src/CYdLidar.h:48[m[K,
+[1.419s]                  from [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/src/ydlidar_node.cpp:16[m[K:
+[1.419s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/ydlidar_protocol.h:[m[K At global scope:
+[1.420s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/ydlidar_protocol.h:291:22:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kdevice_info::firmware_version[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[1.424s]   291 |   device_info di = {0[01;35m[K}[m[K;
+[1.425s]       |                      [01;35m[K^[m[K
+[1.425s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/ydlidar_protocol.h:291:22:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kdevice_info::hardware_version[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[1.425s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/ydlidar_protocol.h:291:22:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kdevice_info::serialnum[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[1.448s] In file included from [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/src/CYdLidar.h:48[m[K,
+[1.448s]                  from [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/src/ydlidar_node.cpp:16[m[K:
+[1.448s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:[m[K In member function ‘[01m[Kvirtual bool ydlidar::core::common::DriverInterface::getDeviceInfoEx(device_info&, int)[m[K’:
+[1.448s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:285:59:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktype[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.448s]   285 |         virtual bool getDeviceInfoEx(device_info &di, [01;35m[Kint type=EPT_Module[m[K)
+[1.448s]       |                                                       [01;35m[K~~~~^~~~~~~~~~~~~~~[m[K
+[1.448s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:[m[K In member function ‘[01m[Kvirtual result_t ydlidar::core::common::DriverInterface::getScanFrequency(scan_frequency&, uint32_t)[m[K’:
+[1.448s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:340:59:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kfrequency[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.448s]   340 |         virtual result_t getScanFrequency([01;35m[Kscan_frequency &frequency[m[K,
+[1.448s]       |                                           [01;35m[K~~~~~~~~~~~~~~~~^~~~~~~~~[m[K
+[1.448s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:341:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.448s]   341 |                                           [01;35m[Kuint32_t timeout = DEFAULT_TIMEOUT[m[K)
+[1.448s]       |                                           [01;35m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.448s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:[m[K In member function ‘[01m[Kvirtual result_t ydlidar::core::common::DriverInterface::setScanFrequencyAdd(scan_frequency&, uint32_t)[m[K’:
+[1.448s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:355:62:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kfrequency[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.448s]   355 |         virtual result_t setScanFrequencyAdd([01;35m[Kscan_frequency &frequency[m[K,
+[1.448s]       |                                              [01;35m[K~~~~~~~~~~~~~~~~^~~~~~~~~[m[K
+[1.448s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:356:55:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.448s]   356 |                                              [01;35m[Kuint32_t timeout = DEFAULT_TIMEOUT[m[K)
+[1.449s]       |                                              [01;35m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.449s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:[m[K In member function ‘[01m[Kvirtual result_t ydlidar::core::common::DriverInterface::setScanFrequencyDis(scan_frequency&, uint32_t)[m[K’:
+[1.449s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:370:62:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kfrequency[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.449s]   370 |         virtual result_t setScanFrequencyDis([01;35m[Kscan_frequency &frequency[m[K,
+[1.449s]       |                                              [01;35m[K~~~~~~~~~~~~~~~~^~~~~~~~~[m[K
+[1.449s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:371:55:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.449s]   371 |                                              [01;35m[Kuint32_t timeout = DEFAULT_TIMEOUT[m[K)
+[1.449s]       |                                              [01;35m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.449s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:[m[K In member function ‘[01m[Kvirtual result_t ydlidar::core::common::DriverInterface::setScanFrequencyAddMic(scan_frequency&, uint32_t)[m[K’:
+[1.449s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:385:65:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kfrequency[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.449s]   385 |         virtual result_t setScanFrequencyAddMic([01;35m[Kscan_frequency &frequency[m[K,
+[1.449s]       |                                                 [01;35m[K~~~~~~~~~~~~~~~~^~~~~~~~~[m[K
+[1.449s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:386:58:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.449s]   386 |                                                 [01;35m[Kuint32_t timeout = DEFAULT_TIMEOUT[m[K)
+[1.449s]       |                                                 [01;35m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.449s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:[m[K In member function ‘[01m[Kvirtual result_t ydlidar::core::common::DriverInterface::setScanFrequencyDisMic(scan_frequency&, uint32_t)[m[K’:
+[1.449s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:400:65:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kfrequency[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.449s]   400 |         virtual result_t setScanFrequencyDisMic([01;35m[Kscan_frequency &frequency[m[K,
+[1.449s]       |                                                 [01;35m[K~~~~~~~~~~~~~~~~^~~~~~~~~[m[K
+[1.449s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:401:58:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.449s]   401 |                                                 [01;35m[Kuint32_t timeout = DEFAULT_TIMEOUT[m[K)
+[1.450s]       |                                                 [01;35m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.450s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:[m[K In member function ‘[01m[Kvirtual result_t ydlidar::core::common::DriverInterface::getSamplingRate(sampling_rate&, uint32_t)[m[K’:
+[1.450s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:415:57:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Krate[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.450s]   415 |         virtual result_t getSamplingRate([01;35m[Ksampling_rate &rate[m[K,
+[1.450s]       |                                          [01;35m[K~~~~~~~~~~~~~~~^~~~[m[K
+[1.450s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:416:51:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.450s]   416 |                                          [01;35m[Kuint32_t timeout = DEFAULT_TIMEOUT[m[K)
+[1.450s]       |                                          [01;35m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.450s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:[m[K In member function ‘[01m[Kvirtual result_t ydlidar::core::common::DriverInterface::setSamplingRate(sampling_rate&, uint32_t)[m[K’:
+[1.450s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:430:57:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Krate[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.450s]   430 |         virtual result_t setSamplingRate([01;35m[Ksampling_rate &rate[m[K,
+[1.450s]       |                                          [01;35m[K~~~~~~~~~~~~~~~^~~~[m[K
+[1.450s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:431:51:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.450s]   431 |                                          [01;35m[Kuint32_t timeout = DEFAULT_TIMEOUT[m[K)
+[1.450s]       |                                          [01;35m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.450s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:[m[K In member function ‘[01m[Kvirtual result_t ydlidar::core::common::DriverInterface::getZeroOffsetAngle(offset_angle&, uint32_t)[m[K’:
+[1.450s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:445:59:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kangle[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.450s]   445 |         virtual result_t getZeroOffsetAngle([01;35m[Koffset_angle &angle[m[K,
+[1.450s]       |                                             [01;35m[K~~~~~~~~~~~~~~^~~~~[m[K
+[1.450s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:446:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.450s]   446 |                                             [01;35m[Kuint32_t timeout = DEFAULT_TIMEOUT[m[K)
+[1.450s]       |                                             [01;35m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.450s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:[m[K In member function ‘[01m[Kvirtual result_t ydlidar::core::common::DriverInterface::setScanHeartbeat(scan_heart_beat&, uint32_t)[m[K’:
+[1.450s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:461:60:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kbeat[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.451s]   461 |         virtual result_t setScanHeartbeat([01;35m[Kscan_heart_beat &beat[m[K,
+[1.451s]       |                                           [01;35m[K~~~~~~~~~~~~~~~~~^~~~[m[K
+[1.451s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:462:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.451s]   462 |                                           [01;35m[Kuint32_t timeout = DEFAULT_TIMEOUT[m[K)
+[1.451s]       |                                           [01;35m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.451s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:[m[K In member function ‘[01m[Kvirtual result_t ydlidar::core::common::DriverInterface::setWorkMode(int, uint8_t)[m[K’:
+[1.451s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:493:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.451s]   493 |         virtual result_t setWorkMode([01;35m[Kint mode = 0[m[K, uint8_t addr = 0x00) {
+[1.479s]       |                                      [01;35m[K~~~~^~~~~~~~[m[K
+[1.479s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/sdk/core/common/DriverInterface.h:493:60:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kaddr[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.479s]   493 |         virtual result_t setWorkMode(int mode = 0, [01;35m[Kuint8_t addr = 0x00[m[K) {
+[1.479s]       |                                                    [01;35m[K~~~~~~~~^~~~~~~~~~~[m[K
+[4.596s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/src/ydlidar_node.cpp:[m[K In lambda function:
+[4.596s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/src/ydlidar_node.cpp:169:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Krequest_header[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.596s]   169 |     [&laser]([01;35m[Kconst std::shared_ptr<rmw_request_id_t> request_header[m[K,
+[4.596s]       |              [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[4.596s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/src/ydlidar_node.cpp:170:56:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kreq[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.596s]   170 |   [01;35m[Kconst std::shared_ptr<std_srvs::srv::Empty::Request> req[m[K,
+[4.597s]       |   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[4.597s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/src/ydlidar_node.cpp:171:51:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kresponse[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.597s]   171 |   [01;35m[Kstd::shared_ptr<std_srvs::srv::Empty::Response> response[m[K) -> bool
+[4.597s]       |   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[4.615s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/src/ydlidar_node.cpp:[m[K In lambda function:
+[4.615s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/src/ydlidar_node.cpp:179:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Krequest_header[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.615s]   179 |     [&laser]([01;35m[Kconst std::shared_ptr<rmw_request_id_t> request_header[m[K,
+[4.615s]       |              [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[4.615s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/src/ydlidar_node.cpp:180:56:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kreq[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.615s]   180 |   [01;35m[Kconst std::shared_ptr<std_srvs::srv::Empty::Request> req[m[K,
+[4.615s]       |   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[4.615s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/ydlidar_ros2/src/ydlidar_node.cpp:181:51:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kresponse[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.615s]   181 |   [01;35m[Kstd::shared_ptr<std_srvs::srv::Empty::Response> response[m[K) -> bool
+[4.615s]       |   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[9.206s] [ 16%] [32m[1mLinking CXX executable ydlidar_node[0m
+[9.939s] [100%] Built target ydlidar_node
+[10.034s] Invoked command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ydlidar' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ydlidar -- -j4 -l4
+[10.067s] Invoking command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ydlidar': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ydlidar
+[10.076s] -- Install configuration: ""
+[10.079s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/lib/ydlidar/ydlidar_node
+[10.086s] -- Set runtime path of "/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/lib/ydlidar/ydlidar_node" to ""
+[10.092s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/lib/ydlidar/ydlidar_client
+[10.092s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/launch
+[10.093s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/launch/ydlidar_launch.py
+[10.093s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/launch/ydlidar.py
+[10.094s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/params
+[10.098s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/params/ydlidar.yaml
+[10.098s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/startup
+[10.098s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/startup/initenv.sh
+[10.098s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/config
+[10.098s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/config/ydlidar.rviz
+[10.099s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ament_index/resource_index/package_run_dependencies/ydlidar
+[10.099s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ament_index/resource_index/parent_prefix_path/ydlidar
+[10.099s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/environment/ament_prefix_path.sh
+[10.099s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/environment/ament_prefix_path.dsv
+[10.099s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/environment/path.sh
+[10.099s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/environment/path.dsv
+[10.099s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/local_setup.bash
+[10.100s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/local_setup.sh
+[10.100s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/local_setup.zsh
+[10.100s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/local_setup.dsv
+[10.100s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/package.dsv
+[10.104s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ament_index/resource_index/packages/ydlidar
+[10.104s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/cmake/ydlidarConfig.cmake
+[10.104s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/cmake/ydlidarConfig-version.cmake
+[10.105s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/package.xml
+[10.119s] Invoked command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ydlidar' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ydlidar

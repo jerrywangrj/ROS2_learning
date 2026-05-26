@@ -1,0 +1,6 @@
+{
+  "package_name": "temperature",
+  "non_idl_tuples": [
+    "/home/ros2/my_bot/my_bot_esp32/my_bot_ws/extra_packages/temperature:msg/Temperature.msg"
+  ]
+}

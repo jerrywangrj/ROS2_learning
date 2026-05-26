@@ -1,0 +1,32 @@
+running egg_info
+creating ../../build/alarm_speaker/alarm_speaker.egg-info
+writing ../../build/alarm_speaker/alarm_speaker.egg-info/PKG-INFO
+writing dependency_links to ../../build/alarm_speaker/alarm_speaker.egg-info/dependency_links.txt
+writing entry points to ../../build/alarm_speaker/alarm_speaker.egg-info/entry_points.txt
+writing requirements to ../../build/alarm_speaker/alarm_speaker.egg-info/requires.txt
+writing top-level names to ../../build/alarm_speaker/alarm_speaker.egg-info/top_level.txt
+writing manifest file '../../build/alarm_speaker/alarm_speaker.egg-info/SOURCES.txt'
+reading manifest file '../../build/alarm_speaker/alarm_speaker.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../../build/alarm_speaker/alarm_speaker.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/alarm_speaker/build
+creating /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/alarm_speaker/build/lib
+creating /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/alarm_speaker/build/lib/alarm_speaker
+copying alarm_speaker/__init__.py -> /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/alarm_speaker/build/lib/alarm_speaker
+running install
+running install_lib
+creating /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker/lib/python3.10/site-packages/alarm_speaker
+copying /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/alarm_speaker/build/lib/alarm_speaker/__init__.py -> /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker/lib/python3.10/site-packages/alarm_speaker
+byte-compiling /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker/lib/python3.10/site-packages/alarm_speaker/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker/share/ament_index
+creating /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker/share/ament_index/resource_index
+creating /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker/share/ament_index/resource_index/packages
+copying resource/alarm_speaker -> /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker/share/ament_index/resource_index/packages
+copying package.xml -> /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker/share/alarm_speaker
+running install_egg_info
+Copying ../../build/alarm_speaker/alarm_speaker.egg-info to /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker/lib/python3.10/site-packages/alarm_speaker-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/alarm_speaker/install.log'

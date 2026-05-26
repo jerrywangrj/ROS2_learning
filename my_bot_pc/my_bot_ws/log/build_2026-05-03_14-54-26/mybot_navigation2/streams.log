@@ -1,0 +1,39 @@
+[0.037s] Invoking command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2': AMENT_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance:/opt/ros/humble LD_LIBRARY_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2 -- -j4 -l4
+[0.179s] [35m[1mConsolidate compiler generated dependencies of target muti_point_nav[0m
+[0.203s] [ 25%] [32mBuilding CXX object CMakeFiles/ultrasonic.dir/src/ultrasonic.cpp.o[0m
+[0.229s] [ 75%] Built target muti_point_nav
+[11.555s] [100%] [32m[1mLinking CXX executable ultrasonic[0m
+[12.135s] [100%] Built target ultrasonic
+[12.147s] Invoked command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2' returned '0': AMENT_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance:/opt/ros/humble LD_LIBRARY_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2 -- -j4 -l4
+[12.149s] Invoking command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2': AMENT_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance:/opt/ros/humble LD_LIBRARY_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2
+[12.158s] -- Install configuration: ""
+[12.158s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/launch
+[12.159s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/launch/navigate.launch.py
+[12.159s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/launch/navigation2.launch.py
+[12.159s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/config
+[12.160s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/config/myslam.yaml
+[12.160s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/config/nav2_params.yaml
+[12.160s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/maps
+[12.160s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/maps/room1.pgm
+[12.161s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/maps/room.yaml
+[12.161s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/maps/room.pgm
+[12.161s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/maps/room1.yaml
+[12.161s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/lib/mybot_navigation2/ultrasonic
+[12.169s] -- Set runtime path of "/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/lib/mybot_navigation2/ultrasonic" to ""
+[12.170s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/lib/mybot_navigation2/muti_point_nav
+[12.171s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/ament_index/resource_index/package_run_dependencies/mybot_navigation2
+[12.171s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/ament_index/resource_index/parent_prefix_path/mybot_navigation2
+[12.172s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/environment/ament_prefix_path.sh
+[12.172s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/environment/ament_prefix_path.dsv
+[12.172s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/environment/path.sh
+[12.172s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/environment/path.dsv
+[12.172s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/local_setup.bash
+[12.173s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/local_setup.sh
+[12.173s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/local_setup.zsh
+[12.173s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/local_setup.dsv
+[12.173s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/package.dsv
+[12.174s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/ament_index/resource_index/packages/mybot_navigation2
+[12.175s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/cmake/mybot_navigation2Config.cmake
+[12.175s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/cmake/mybot_navigation2Config-version.cmake
+[12.175s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/package.xml
+[12.178s] Invoked command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2' returned '0': AMENT_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance:/opt/ros/humble LD_LIBRARY_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2

@@ -1,0 +1,7 @@
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/micro_ros_agent/agent/src/xrceagent-build/CMakeFiles/microxrcedds_agent.dir
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/micro_ros_agent/agent/src/xrceagent-build/CMakeFiles/edit_cache.dir
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/micro_ros_agent/agent/src/xrceagent-build/CMakeFiles/rebuild_cache.dir
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/micro_ros_agent/agent/src/xrceagent-build/CMakeFiles/list_install_components.dir
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/micro_ros_agent/agent/src/xrceagent-build/CMakeFiles/install.dir
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/micro_ros_agent/agent/src/xrceagent-build/CMakeFiles/install/local.dir
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/micro_ros_agent/agent/src/xrceagent-build/CMakeFiles/install/strip.dir

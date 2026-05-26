@@ -1,0 +1,21 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from temperature/msg/Temperature.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module temperature {
+  module msg {
+    struct Temperature {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "目标物体温度：摄氏度")
+      float object_temperature_c;
+
+      @verbatim (language="comment", text=
+        "环境温度：摄氏度")
+      float ambient_temperature_c;
+    };
+  };
+};

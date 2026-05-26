@@ -1,0 +1,49 @@
+[0.040s] Invoking command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/my_bot/my_bot_pc/my_bot_ws/src/mybot_navigation2 -DCMAKE_INSTALL_PREFIX=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2
+[0.447s] -- The C compiler identification is GNU 11.4.0
+[0.601s] -- The CXX compiler identification is GNU 11.4.0
+[0.615s] -- Detecting C compiler ABI info
+[0.786s] -- Detecting C compiler ABI info - done
+[0.795s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.796s] -- Detecting C compile features
+[0.798s] -- Detecting C compile features - done
+[0.806s] -- Detecting CXX compiler ABI info
+[0.940s] -- Detecting CXX compiler ABI info - done
+[0.946s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.949s] -- Detecting CXX compile features
+[0.949s] -- Detecting CXX compile features - done
+[0.956s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.295s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.531s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.672s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.672s] -- Added test 'lint_cmake' to check CMake code style
+[1.674s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.675s] -- Added test 'xmllint' to check XML markup files
+[1.679s] -- Configuring done
+[1.683s] -- Generating done
+[1.686s] -- Build files have been written to: /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2
+[1.691s] Invoked command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/my_bot/my_bot_pc/my_bot_ws/src/mybot_navigation2 -DCMAKE_INSTALL_PREFIX=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2
+[1.693s] Invoking command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2 -- -j4 -l4
+[1.739s] Invoked command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2 -- -j4 -l4
+[1.741s] Invoking command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2
+[1.751s] -- Install configuration: ""
+[1.751s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/launch
+[1.751s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/launch/navigation2.launch.py
+[1.752s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/config
+[1.752s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/config/nav2_params.yaml
+[1.752s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/maps
+[1.753s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/ament_index/resource_index/package_run_dependencies/mybot_navigation2
+[1.753s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/ament_index/resource_index/parent_prefix_path/mybot_navigation2
+[1.753s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/environment/ament_prefix_path.sh
+[1.753s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/environment/ament_prefix_path.dsv
+[1.753s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/environment/path.sh
+[1.753s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/environment/path.dsv
+[1.753s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/local_setup.bash
+[1.753s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/local_setup.sh
+[1.755s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/local_setup.zsh
+[1.755s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/local_setup.dsv
+[1.755s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/package.dsv
+[1.755s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/ament_index/resource_index/packages/mybot_navigation2
+[1.755s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/cmake/mybot_navigation2Config.cmake
+[1.756s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/cmake/mybot_navigation2Config-version.cmake
+[1.756s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2/share/mybot_navigation2/package.xml
+[1.759s] Invoked command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2

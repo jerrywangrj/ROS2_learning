@@ -1,0 +1,4 @@
+source;share/ultrasonic_distance/local_setup.bash
+source;share/ultrasonic_distance/local_setup.dsv
+source;share/ultrasonic_distance/local_setup.sh
+source;share/ultrasonic_distance/local_setup.zsh

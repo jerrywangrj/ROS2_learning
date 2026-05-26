@@ -1,0 +1,7 @@
+{
+  "package_name": "gas_concentration",
+  "non_idl_tuples": [
+    "/home/ros2/my_bot/my_bot_esp32/my_bot_ws/extra_packages/gas_concentration:msg/Mq7message.msg",
+    "/home/ros2/my_bot/my_bot_esp32/my_bot_ws/extra_packages/gas_concentration:msg/Mq2message.msg"
+  ]
+}

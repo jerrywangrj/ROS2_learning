@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"name": "my_bot_ws",
+			"path": "."
+		},
+		{
+			"name": "text_mainboard",
+			"path": "../../text_mainboard"
+		}
+	],
+	"settings": {}
+}

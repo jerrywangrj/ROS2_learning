@@ -1,0 +1,321 @@
+[0.030s] Invoking command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/micro_ros_agent': AMENT_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/ros2/my_bot/my_bot_pc/my_bot_ws/src/micro-ROS-Agent/micro_ros_agent -DCMAKE_INSTALL_PREFIX=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent
+[0.164s] -- The C compiler identification is GNU 11.4.0
+[0.179s] -- Detecting C compiler ABI info
+[0.317s] -- Detecting C compiler ABI info - done
+[0.318s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.318s] -- Detecting C compile features
+[0.318s] -- Detecting C compile features - done
+[0.396s] -- The CXX compiler identification is GNU 11.4.0
+[0.405s] -- Detecting CXX compiler ABI info
+[0.508s] -- Detecting CXX compiler ABI info - done
+[0.516s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.517s] -- Detecting CXX compile features
+[0.517s] -- Detecting CXX compile features - done
+[0.561s] -- Configuring done
+[0.565s] -- Generating done
+[0.570s] -- Build files have been written to: /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/micro_ros_agent
+[0.578s] Invoked command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/micro_ros_agent' returned '0': AMENT_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/ros2/my_bot/my_bot_pc/my_bot_ws/src/micro-ROS-Agent/micro_ros_agent -DCMAKE_INSTALL_PREFIX=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent
+[0.578s] Invoking command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/micro_ros_agent': AMENT_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/micro_ros_agent -- -j4 -l4
+[0.631s] [  6%] [34m[1mCreating directories for 'xrceagent'[0m
+[0.720s] [ 12%] [34m[1mPerforming download step (git clone) for 'xrceagent'[0m
+[0.751s] 正克隆到 'xrceagent'...
+[89.418s] HEAD 目前位于 57d0862 Release v2.4.2
+[89.486s] [ 18%] [34m[1mPerforming update step for 'xrceagent'[0m
+[89.516s] [ 25%] [34m[1mNo patch step for 'xrceagent'[0m
+[89.544s] [ 31%] [34m[1mPerforming configure step for 'xrceagent'[0m
+[89.553s] loading initial cache file /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/micro_ros_agent/agent/tmp/xrceagent-cache-.cmake
+[89.637s] -- The C compiler identification is GNU 11.4.0
+[89.647s] -- Detecting C compiler ABI info
+[89.724s] -- Detecting C compiler ABI info - done
+[89.729s] -- Check for working C compiler: /usr/bin/cc - skipped
+[89.729s] -- Detecting C compile features
+[89.730s] -- Detecting C compile features - done
+[89.780s] -- The CXX compiler identification is GNU 11.4.0
+[89.787s] -- Detecting CXX compiler ABI info
+[89.869s] -- Detecting CXX compiler ABI info - done
+[89.875s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[89.876s] -- Detecting CXX compile features
+[89.876s] -- Detecting CXX compile features - done
+[89.885s] -- Looking for pthread.h
+[89.964s] -- Looking for pthread.h - found
+[89.964s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[90.044s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[90.045s] -- Found Threads: TRUE  
+[90.055s] -- Configuring done
+[90.057s] -- Generating done
+[90.058s] -- Build files have been written to: /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/micro_ros_agent/agent/src/xrceagent-build
+[90.080s] [ 37%] [34m[1mPerforming build step for 'xrceagent'[0m
+[90.124s] [ 12%] [34m[1mCreating directories for 'uagent'[0m
+[90.200s] [ 25%] [34m[1mNo download step for 'uagent'[0m
+[90.228s] [ 37%] [34m[1mNo update step for 'uagent'[0m
+[90.254s] [ 50%] [34m[1mNo patch step for 'uagent'[0m
+[90.284s] [ 62%] [34m[1mPerforming configure step for 'uagent'[0m
+[90.293s] loading initial cache file /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/micro_ros_agent/agent/src/xrceagent-build/uagent-prefix/tmp/uagent-cache-.cmake
+[90.298s] -- Setting build type to 'Release' as none was specified.
+[90.331s] [33mCMake Warning (dev) at /usr/share/cmake-3.22/Modules/FindPackageHandleStandardArgs.cmake:438 (message):
+[90.331s]   The package name passed to `find_package_handle_standard_args` (tinyxml2)
+[90.331s]   does not match the name of the calling package (TinyXML2).  This can lead
+[90.331s]   to problems in calling code that expects `find_package` result variables
+[90.331s]   (e.g., `_FOUND`) to follow a certain pattern.
+[90.331s] Call Stack (most recent call first):
+[90.331s]   cmake/modules/FindTinyXML2.cmake:40 (find_package_handle_standard_args)
+[90.331s]   /opt/ros/humble/share/fastrtps/cmake/fastrtps-config.cmake:51 (find_package)
+[90.332s]   CMakeLists.txt:153 (find_package)
+[90.332s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[90.332s] [0m
+[90.332s] -- Found tinyxml2: /usr/lib/x86_64-linux-gnu/libtinyxml2.so  
+[90.395s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[90.403s] -- Configuring done
+[90.415s] -- Generating done
+[90.416s] -- Build files have been written to: /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/micro_ros_agent/agent/src/xrceagent-build
+[90.436s] [ 75%] [34m[1mPerforming build step for 'uagent'[0m
+[90.482s] [  4%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/processor/Processor.cpp.o[0m
+[90.482s] [  4%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Root.cpp.o[0m
+[90.482s] [  7%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Agent.cpp.o[0m
+[90.482s] [  9%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/AgentInstance.cpp.o[0m
+[94.721s] [ 11%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/client/ProxyClient.cpp.o[0m
+[96.472s] [ 14%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/participant/Participant.cpp.o[0m
+[98.008s] [ 16%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/topic/Topic.cpp.o[0m
+[99.867s] [ 19%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/publisher/Publisher.cpp.o[0m
+[100.291s] [ 21%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/subscriber/Subscriber.cpp.o[0m
+[101.143s] [ 23%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/datawriter/DataWriter.cpp.o[0m
+[101.477s] [ 26%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/datareader/DataReader.cpp.o[0m
+[102.669s] [ 28%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/requester/Requester.cpp.o[0m
+[102.878s] [ 30%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/replier/Replier.cpp.o[0m
+[104.332s] [ 33%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/object/XRCEObject.cpp.o[0m
+[104.849s] [ 35%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/XRCETypes.cpp.o[0m
+[104.991s] [ 38%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/MessageHeader.cpp.o[0m
+[105.618s] [ 40%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/SubMessageHeader.cpp.o[0m
+[106.156s] [ 42%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/message/InputMessage.cpp.o[0m
+[106.201s] [ 45%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/message/OutputMessage.cpp.o[0m
+[106.513s] [ 47%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/utils/ArgumentParser.cpp.o[0m
+[108.289s] [ 50%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/Server.cpp.o[0m
+[109.311s] [ 52%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/stream_framing/StreamFramingProtocol.cpp.o[0m
+[109.323s] [ 54%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/custom/CustomAgent.cpp.o[0m
+[109.393s] [ 57%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/udp/UDPv4AgentLinux.cpp.o[0m
+[109.520s] [ 59%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/udp/UDPv6AgentLinux.cpp.o[0m
+[113.004s] [ 61%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/tcp/TCPv4AgentLinux.cpp.o[0m
+[113.021s] [ 64%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/tcp/TCPv6AgentLinux.cpp.o[0m
+[113.068s] [ 66%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/SerialAgentLinux.cpp.o[0m
+[113.931s] [ 69%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/TermiosAgentLinux.cpp.o[0m
+[116.286s] [ 71%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/MultiSerialAgentLinux.cpp.o[0m
+[117.081s] [ 73%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/MultiTermiosAgentLinux.cpp.o[0m
+[117.383s] [ 76%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/PseudoTerminalAgentLinux.cpp.o[0m
+[117.484s] [ 78%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/can/CanAgentLinux.cpp.o[0m
+[119.854s] [ 80%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/discovery/DiscoveryServerLinux.cpp.o[0m
+[120.293s] [ 83%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/discovery/DiscoveryServer.cpp.o[0m
+[120.577s] [ 85%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/TopicPubSubType.cpp.o[0m
+[120.673s] [ 88%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/xmlobjects/xmlobjects.cpp.o[0m
+[120.974s] [ 90%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fast/FastEntities.cpp.o[0m
+[122.145s] [ 92%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fast/FastMiddleware.cpp.o[0m
+[123.140s] [ 95%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fastdds/FastDDSEntities.cpp.o[0m
+[123.204s] [ 97%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fastdds/FastDDSMiddleware.cpp.o[0m
+[129.883s] [100%] [32m[1mLinking CXX shared library libmicroxrcedds_agent.so[0m
+[130.249s] [100%] Built target microxrcedds_agent
+[130.289s] [34m[1mNo install step for 'uagent'[0m
+[130.315s] [34m[1mCompleted 'uagent'[0m
+[130.356s] Built target uagent
+[130.391s] [ 43%] [34m[1mPerforming install step for 'xrceagent'[0m
+[130.447s] [35m[1mConsolidate compiler generated dependencies of target microxrcedds_agent[0m
+[130.521s] [100%] Built target microxrcedds_agent
+[130.542s] [36mInstall the project...[0m
+[130.553s] -- Install configuration: "Release"
+[130.554s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/lib/libmicroxrcedds_agent.so.2.4.2
+[130.558s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/lib/libmicroxrcedds_agent.so.2.4
+[130.559s] -- Set runtime path of "/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/lib/libmicroxrcedds_agent.so.2.4.2" to ""
+[130.559s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/lib/libmicroxrcedds_agent.so
+[130.559s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent
+[130.559s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/object
+[130.559s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/object/XRCEObject.hpp
+[130.559s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/publisher
+[130.559s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/publisher/Publisher.hpp
+[130.560s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/reader
+[130.560s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/reader/Reader.hpp
+[130.560s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/logger
+[130.560s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/logger/Logger.hpp
+[130.560s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/requester
+[130.560s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/requester/Requester.hpp
+[130.560s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/scheduler
+[130.561s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/scheduler/Scheduler.hpp
+[130.561s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/scheduler/PacketScheduler.hpp
+[130.561s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/replier
+[130.561s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/replier/Replier.hpp
+[130.561s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/types
+[130.561s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/types/MessageHeader.hpp
+[130.561s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/types/TopicPubSubType.hpp
+[130.562s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/types/XRCETypes.hpp
+[130.562s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/types/Optional.hpp
+[130.562s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/types/SubMessageHeader.hpp
+[130.562s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/processor
+[130.563s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/processor/Processor.hpp
+[130.563s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/visibility.hpp
+[130.563s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/p2p
+[130.563s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/p2p/InternalClient.hpp
+[130.563s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/p2p/InternalClientManager.hpp
+[130.563s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/Agent.hpp
+[130.564s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/topic
+[130.564s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/topic/Topic.hpp
+[130.564s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/AgentInstance.hpp
+[130.564s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/utils
+[130.565s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/utils/TokenBucket.hpp
+[130.565s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/utils/Conversion.hpp
+[130.565s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/utils/SharedMutex.hpp
+[130.565s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/utils/ArgumentParser.hpp
+[130.565s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/utils/SeqNum.hpp
+[130.566s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/utils/Functions.hpp
+[130.566s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/utils/Color.hpp
+[130.566s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/utils/Time.hpp
+[130.566s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/utils/SharedMutexPriority.hpp
+[130.567s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/subscriber
+[130.567s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/subscriber/Subscriber.hpp
+[130.567s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport
+[130.567s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/udp
+[130.567s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv6AgentWindows.hpp
+[130.567s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv4AgentWindows.hpp
+[130.568s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv6AgentLinux.hpp
+[130.568s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv4AgentLinux.hpp
+[130.568s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/TransportRc.hpp
+[130.568s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/can
+[130.568s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/can/CanAgentLinux.hpp
+[130.569s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/Server.hpp
+[130.569s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint
+[130.569s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint/MultiSerialEndPoint.hpp
+[130.569s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint/CustomEndPoint.hpp
+[130.569s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint/IPv4EndPoint.hpp
+[130.569s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint/CanEndPoint.hpp
+[130.570s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint/IPv6EndPoint.hpp
+[130.570s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint/SerialEndPoint.hpp
+[130.570s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/custom
+[130.570s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/custom/CustomAgent.hpp
+[130.570s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/p2p
+[130.570s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/p2p/AgentDiscovererLinux.hpp
+[130.571s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/p2p/AgentDiscoverer.hpp
+[130.571s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/serial
+[130.571s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/serial/SerialAgentLinux.hpp
+[130.571s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/serial/baud_rate_table_linux.h
+[130.571s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/serial/MultiSerialAgentLinux.hpp
+[130.571s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/serial/PseudoTerminalAgentLinux.hpp
+[130.572s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/serial/MultiTermiosAgentLinux.hpp
+[130.572s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/serial/TermiosAgentLinux.hpp
+[130.572s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/stream_framing
+[130.572s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/stream_framing/StreamFramingProtocol.hpp
+[130.572s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/util
+[130.573s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/util/InterfaceWindows.hpp
+[130.573s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/util/InterfaceLinux.hpp
+[130.573s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp
+[130.573s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPConnection.hpp
+[130.573s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv6AgentLinux.hpp
+[130.574s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPServerBase.hpp
+[130.574s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv4AgentLinux.hpp
+[130.574s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv4AgentWindows.hpp
+[130.574s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv6AgentWindows.hpp
+[130.575s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/SessionManager.hpp
+[130.575s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/discovery
+[130.575s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/discovery/DiscoveryServerWindows.hpp
+[130.575s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/discovery/DiscoveryServerLinux.hpp
+[130.575s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/transport/discovery/DiscoveryServer.hpp
+[130.575s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/datawriter
+[130.576s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/datawriter/DataWriter.hpp
+[130.576s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/client
+[130.576s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/client/ProxyClient.hpp
+[130.576s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/client/session
+[130.576s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/client/session/stream
+[130.576s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/client/session/stream/InputStream.hpp
+[130.576s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/client/session/stream/OutputStream.hpp
+[130.577s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/client/session/SessionInfo.hpp
+[130.577s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/client/session/Session.hpp
+[130.577s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/Root.hpp
+[130.577s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/datareader
+[130.577s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/datareader/DataReader.hpp
+[130.578s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/participant
+[130.578s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/participant/Participant.hpp
+[130.578s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/message
+[130.578s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/message/Packet.hpp
+[130.578s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/message/InputMessage.hpp
+[130.578s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/message/OutputMessage.hpp
+[130.578s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/middleware
+[130.578s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/middleware/fast
+[130.578s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/middleware/fast/FastMiddleware.hpp
+[130.579s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/middleware/fast/FastEntities.hpp
+[130.579s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/middleware/Middleware.hpp
+[130.579s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/middleware/fastdds
+[130.579s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/middleware/fastdds/FastDDSMiddleware.hpp
+[130.579s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/middleware/fastdds/FastDDSEntities.hpp
+[130.580s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/middleware/ced
+[130.580s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/middleware/ced/CedEntities.hpp
+[130.580s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/middleware/ced/CedMiddleware.hpp
+[130.581s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/middleware/utils
+[130.581s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/middleware/utils/Callbacks.hpp
+[130.581s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentTargets.cmake
+[130.582s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentTargets-release.cmake
+[130.582s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/include/uxr/agent/config.hpp
+[130.582s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/share/microxrcedds_agent/LICENSE
+[130.582s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentConfig.cmake
+[130.583s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentConfigVersion.cmake
+[130.604s] [ 50%] [34m[1mCompleted 'xrceagent'[0m
+[130.643s] [ 50%] Built target xrceagent
+[130.669s] [ 56%] [34m[1mCreating directories for 'micro_ros_agent'[0m
+[130.750s] [ 62%] [34m[1mNo download step for 'micro_ros_agent'[0m
+[130.776s] [ 68%] [34m[1mNo update step for 'micro_ros_agent'[0m
+[130.803s] [ 75%] [34m[1mNo patch step for 'micro_ros_agent'[0m
+[130.832s] [ 81%] [34m[1mPerforming configure step for 'micro_ros_agent'[0m
+[130.845s] loading initial cache file /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/micro_ros_agent/micro_ros_agent-prefix/tmp/micro_ros_agent-cache-.cmake
+[130.859s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[131.037s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[131.239s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[131.246s] -- Looking for C++ include pthread.h
+[131.340s] -- Looking for C++ include pthread.h - found
+[131.340s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[131.432s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[131.433s] -- Found Threads: TRUE  
+[131.440s] -- Found rosidl_cmake: 3.1.6 (/opt/ros/humble/share/rosidl_cmake/cmake)
+[131.443s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[131.465s] -- Found fastrtps_cmake_module: 2.2.2 (/opt/ros/humble/share/fastrtps_cmake_module/cmake)
+[131.468s] -- Found rmw_dds_common: 1.6.0 (/opt/ros/humble/share/rmw_dds_common/cmake)
+[131.506s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[131.516s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[131.526s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[131.546s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[131.571s] -- Found rmw_fastrtps_shared_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_shared_cpp/cmake)
+[131.630s] -- Found FastRTPS: /opt/ros/humble/include  
+[131.632s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[131.636s] -- Found ament_cmake_gtest: 1.3.11 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[131.638s] -- Found micro_ros_msgs: 3.0.1 (/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake)
+[131.725s] -- Configuring done
+[131.736s] -- Generating done
+[131.740s] -- Build files have been written to: /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/micro_ros_agent
+[131.767s] [ 87%] [34m[1mPerforming build step for 'micro_ros_agent'[0m
+[131.816s] [ 66%] [32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/graph_manager/graph_manager.cpp.o[0m
+[131.816s] [ 66%] [32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/graph_manager/graph_typesupport.cpp.o[0m
+[131.816s] [ 66%] [32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/Agent.cpp.o[0m
+[131.816s] [ 66%] [32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/main.cpp.o[0m
+[133.937s] [ 83%] [32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/utils/demangle.cpp.o[0m
+[135.686s] [100%] [32m[1mLinking CXX executable micro_ros_agent[0m
+[136.066s] [100%] Built target micro_ros_agent
+[136.092s] [34m[1mNo install step for 'micro_ros_agent'[0m
+[136.119s] [34m[1mCompleted 'micro_ros_agent'[0m
+[136.156s] Built target micro_ros_agent
+[136.219s] Invoked command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/micro_ros_agent' returned '0': AMENT_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/micro_ros_agent -- -j4 -l4
+[136.240s] Invoking command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/micro_ros_agent': AMENT_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/micro_ros_agent
+[136.251s] -- Install configuration: ""
+[136.252s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/share/ament_index/resource_index/package_run_dependencies/micro_ros_agent
+[136.252s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/share/ament_index/resource_index/parent_prefix_path/micro_ros_agent
+[136.252s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/share/micro_ros_agent/environment/ament_prefix_path.sh
+[136.252s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/share/micro_ros_agent/environment/ament_prefix_path.dsv
+[136.253s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/share/micro_ros_agent/environment/path.sh
+[136.253s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/share/micro_ros_agent/environment/path.dsv
+[136.253s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/share/micro_ros_agent/local_setup.bash
+[136.253s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/share/micro_ros_agent/local_setup.sh
+[136.253s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/share/micro_ros_agent/local_setup.zsh
+[136.253s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/share/micro_ros_agent/local_setup.dsv
+[136.253s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/share/micro_ros_agent/package.dsv
+[136.253s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/share/ament_index/resource_index/packages/micro_ros_agent
+[136.253s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/share/micro_ros_agent/cmake/ament_cmake_export_dependencies-extras.cmake
+[136.253s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/share/micro_ros_agent/cmake/micro_ros_agentConfig.cmake
+[136.253s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/share/micro_ros_agent/cmake/micro_ros_agentConfig-version.cmake
+[136.253s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/share/micro_ros_agent/package.xml
+[136.253s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/lib/micro_ros_agent/micro_ros_agent
+[136.253s] -- Set runtime path of "/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/lib/micro_ros_agent/micro_ros_agent" to ""
+[136.253s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/share/micro_ros_agent/launch
+[136.253s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent/share/micro_ros_agent/launch/micro_ros_agent_launch.py
+[136.254s] Invoked command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/micro_ros_agent' returned '0': AMENT_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/micro_ros_agent

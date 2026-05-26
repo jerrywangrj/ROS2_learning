@@ -1,0 +1,228 @@
+[0.030s] Invoking command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/temperature': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/my_bot/my_bot_pc/my_bot_ws/src/temperature -DCMAKE_INSTALL_PREFIX=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature
+[0.151s] -- The C compiler identification is GNU 11.4.0
+[0.286s] -- The CXX compiler identification is GNU 11.4.0
+[0.304s] -- Detecting C compiler ABI info
+[0.490s] -- Detecting C compiler ABI info - done
+[0.500s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.501s] -- Detecting C compile features
+[0.501s] -- Detecting C compile features - done
+[0.510s] -- Detecting CXX compiler ABI info
+[0.720s] -- Detecting CXX compiler ABI info - done
+[0.750s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.750s] -- Detecting CXX compile features
+[0.750s] -- Detecting CXX compile features - done
+[0.758s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.309s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.722s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.741s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.760s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.921s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.111s] -- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)
+[3.211s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[3.788s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.785s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.863s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[4.873s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[4.969s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[4.969s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[4.969s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[4.969s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[5.042s] -- Found PythonExtra: .so  
+[5.217s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[5.292s] -- Added test 'lint_cmake' to check CMake code style
+[5.294s] -- Added test 'xmllint' to check XML markup files
+[5.303s] -- Configuring done
+[5.533s] -- Generating done
+[5.578s] -- Build files have been written to: /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/temperature
+[5.591s] Invoked command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/temperature' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/my_bot/my_bot_pc/my_bot_ws/src/temperature -DCMAKE_INSTALL_PREFIX=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature
+[5.605s] Invoking command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/temperature': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/temperature -- -j4 -l4
+[5.846s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[5.892s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[5.915s] [  6%] Built target ament_cmake_python_copy_temperature
+[6.905s] [  6%] Built target temperature__cpp
+[6.907s] [  9%] [32mBuilding C object CMakeFiles/temperature__rosidl_generator_c.dir/rosidl_generator_c/temperature/msg/detail/temperature__functions.c.o[0m
+[6.928s] [ 12%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[6.934s] [ 16%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[7.006s] [ 19%] [32m[1mLinking C shared library libtemperature__rosidl_generator_c.so[0m
+[7.101s] running egg_info
+[7.101s] creating temperature.egg-info
+[7.101s] writing temperature.egg-info/PKG-INFO
+[7.101s] writing dependency_links to temperature.egg-info/dependency_links.txt
+[7.101s] writing top-level names to temperature.egg-info/top_level.txt
+[7.101s] writing manifest file 'temperature.egg-info/SOURCES.txt'
+[7.105s] reading manifest file 'temperature.egg-info/SOURCES.txt'
+[7.105s] writing manifest file 'temperature.egg-info/SOURCES.txt'
+[7.197s] [ 19%] Built target temperature__rosidl_generator_c
+[7.232s] [ 22%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[7.279s] [ 22%] Built target ament_cmake_python_build_temperature_egg
+[7.328s] [ 25%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[7.555s] [ 29%] [32mBuilding CXX object CMakeFiles/temperature__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/temperature/msg/temperature__type_support.cpp.o[0m
+[7.698s] [ 32%] [32mBuilding CXX object CMakeFiles/temperature__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/temperature/msg/detail/dds_fastrtps/temperature__type_support.cpp.o[0m
+[7.899s] [ 35%] [32mBuilding CXX object CMakeFiles/temperature__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/temperature/msg/detail/temperature__type_support_c.cpp.o[0m
+[7.945s] [ 38%] [32mBuilding CXX object CMakeFiles/temperature__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/temperature/msg/detail/temperature__type_support.cpp.o[0m
+[8.041s] [ 41%] [32m[1mLinking CXX shared library libtemperature__rosidl_typesupport_cpp.so[0m
+[8.095s] [ 41%] Built target temperature__rosidl_typesupport_cpp
+[8.107s] [ 45%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[8.470s] [ 48%] [32mBuilding C object CMakeFiles/temperature__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/temperature/msg/detail/temperature__type_support.c.o[0m
+[8.618s] [ 51%] [32m[1mLinking C shared library libtemperature__rosidl_typesupport_introspection_c.so[0m
+[8.714s] [ 51%] Built target temperature__rosidl_typesupport_introspection_c
+[8.728s] [ 54%] [32m[1mLinking CXX shared library libtemperature__rosidl_typesupport_fastrtps_c.so[0m
+[8.743s] [ 58%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[8.814s] [ 61%] [32m[1mLinking CXX shared library libtemperature__rosidl_typesupport_fastrtps_cpp.so[0m
+[8.983s] [ 61%] Built target temperature__rosidl_typesupport_fastrtps_c
+[9.001s] [ 61%] Built target temperature__rosidl_typesupport_fastrtps_cpp
+[9.009s] [ 64%] [32m[1mLinking CXX shared library libtemperature__rosidl_typesupport_introspection_cpp.so[0m
+[9.166s] [ 64%] Built target temperature__rosidl_typesupport_introspection_cpp
+[9.247s] [ 67%] [32mBuilding CXX object CMakeFiles/temperature__rosidl_typesupport_c.dir/rosidl_typesupport_c/temperature/msg/temperature__type_support.cpp.o[0m
+[9.295s] [ 70%] [32m[1mLinking CXX shared library libtemperature__rosidl_typesupport_c.so[0m
+[9.370s] [ 70%] Built target temperature__rosidl_typesupport_c
+[9.409s] [ 70%] Built target temperature
+[9.457s] [ 74%] [34m[1mGenerating Python code for ROS interfaces[0m
+[10.159s] [ 74%] Built target temperature__py
+[10.187s] [ 77%] [32mBuilding C object CMakeFiles/temperature__rosidl_generator_py.dir/rosidl_generator_py/temperature/msg/_temperature_s.c.o[0m
+[10.307s] [ 80%] [32m[1mLinking C shared library rosidl_generator_py/temperature/libtemperature__rosidl_generator_py.so[0m
+[10.378s] [ 80%] Built target temperature__rosidl_generator_py
+[10.417s] [ 83%] [32mBuilding C object CMakeFiles/temperature__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/temperature/_temperature_s.ep.rosidl_typesupport_c.c.o[0m
+[10.426s] [ 87%] [32mBuilding C object CMakeFiles/temperature__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/temperature/_temperature_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[10.427s] [ 90%] [32mBuilding C object CMakeFiles/temperature__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/temperature/_temperature_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[10.545s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/temperature/temperature_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[10.558s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/temperature/temperature_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[10.572s] [100%] [32m[1mLinking C shared library rosidl_generator_py/temperature/temperature_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[10.622s] [100%] Built target temperature__rosidl_typesupport_c__pyext
+[10.622s] [100%] Built target temperature__rosidl_typesupport_introspection_c__pyext
+[10.632s] [100%] Built target temperature__rosidl_typesupport_fastrtps_c__pyext
+[10.660s] Invoked command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/temperature' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/temperature -- -j4 -l4
+[10.661s] Invoking command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/temperature': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/temperature
+[10.666s] -- Install configuration: ""
+[10.667s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/ament_index/resource_index/rosidl_interfaces/temperature
+[10.667s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature
+[10.667s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg
+[10.667s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/rosidl_generator_c__visibility_control.h
+[10.667s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/detail
+[10.667s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/detail/temperature__functions.c
+[10.668s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/detail/temperature__struct.h
+[10.668s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/detail/temperature__functions.h
+[10.668s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/detail/temperature__type_support.h
+[10.668s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/temperature.h
+[10.668s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/environment/library_path.sh
+[10.668s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/environment/library_path.dsv
+[10.669s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/lib/libtemperature__rosidl_generator_c.so
+[10.669s] -- Set runtime path of "/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/lib/libtemperature__rosidl_generator_c.so" to ""
+[10.669s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature
+[10.669s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg
+[10.669s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/detail
+[10.670s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/detail/temperature__rosidl_typesupport_fastrtps_c.h
+[10.670s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[10.670s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/lib/libtemperature__rosidl_typesupport_fastrtps_c.so
+[10.671s] -- Set runtime path of "/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/lib/libtemperature__rosidl_typesupport_fastrtps_c.so" to ""
+[10.671s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature
+[10.674s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg
+[10.674s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/detail
+[10.674s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/detail/temperature__type_support.c
+[10.674s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/detail/temperature__rosidl_typesupport_introspection_c.h
+[10.674s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[10.674s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/lib/libtemperature__rosidl_typesupport_introspection_c.so
+[10.674s] -- Set runtime path of "/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/lib/libtemperature__rosidl_typesupport_introspection_c.so" to ""
+[10.674s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/lib/libtemperature__rosidl_typesupport_c.so
+[10.675s] -- Set runtime path of "/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/lib/libtemperature__rosidl_typesupport_c.so" to ""
+[10.675s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature
+[10.675s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg
+[10.675s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/rosidl_generator_cpp__visibility_control.hpp
+[10.675s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/temperature.hpp
+[10.675s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/detail
+[10.675s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/detail/temperature__type_support.hpp
+[10.675s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/detail/temperature__traits.hpp
+[10.675s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/detail/temperature__builder.hpp
+[10.675s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/detail/temperature__struct.hpp
+[10.676s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature
+[10.676s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg
+[10.677s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/detail
+[10.677s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/detail/temperature__rosidl_typesupport_fastrtps_cpp.hpp
+[10.677s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/detail/dds_fastrtps
+[10.677s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[10.677s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/lib/libtemperature__rosidl_typesupport_fastrtps_cpp.so
+[10.677s] -- Set runtime path of "/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/lib/libtemperature__rosidl_typesupport_fastrtps_cpp.so" to ""
+[10.677s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature
+[10.677s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg
+[10.679s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/detail
+[10.679s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/detail/temperature__rosidl_typesupport_introspection_cpp.hpp
+[10.679s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/include/temperature/temperature/msg/detail/temperature__type_support.cpp
+[10.679s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/lib/libtemperature__rosidl_typesupport_introspection_cpp.so
+[10.679s] -- Set runtime path of "/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/lib/libtemperature__rosidl_typesupport_introspection_cpp.so" to ""
+[10.679s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/lib/libtemperature__rosidl_typesupport_cpp.so
+[10.679s] -- Set runtime path of "/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/lib/libtemperature__rosidl_typesupport_cpp.so" to ""
+[10.679s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/environment/pythonpath.sh
+[10.679s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/environment/pythonpath.dsv
+[10.679s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature-0.0.0-py3.10.egg-info
+[10.679s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature-0.0.0-py3.10.egg-info/SOURCES.txt
+[10.679s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature-0.0.0-py3.10.egg-info/PKG-INFO
+[10.679s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature-0.0.0-py3.10.egg-info/top_level.txt
+[10.679s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature-0.0.0-py3.10.egg-info/dependency_links.txt
+[10.680s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature
+[10.680s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature/libtemperature__rosidl_generator_py.so
+[10.680s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature/msg
+[10.680s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature/msg/_temperature_s.c
+[10.680s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature/msg/_temperature.py
+[10.680s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature/msg/__init__.py
+[10.680s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature/_temperature_s.ep.rosidl_typesupport_c.c
+[10.680s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature/temperature_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[10.682s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature/_temperature_s.ep.rosidl_typesupport_introspection_c.c
+[10.682s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature/_temperature_s.ep.rosidl_typesupport_fastrtps_c.c
+[10.682s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature/temperature_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[10.682s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature/__init__.py
+[10.683s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature/temperature_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[10.726s] Listing '/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature'...
+[10.726s] Compiling '/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature/__init__.py'...
+[10.726s] Listing '/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature/msg'...
+[10.727s] Compiling '/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature/msg/__init__.py'...
+[10.727s] Compiling '/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature/msg/_temperature.py'...
+[10.730s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature/temperature_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[10.730s] -- Set runtime path of "/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature/temperature_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[10.730s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature/temperature_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[10.730s] -- Set runtime path of "/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature/temperature_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[10.733s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature/temperature_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[10.733s] -- Set runtime path of "/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages/temperature/temperature_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[10.733s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/lib/libtemperature__rosidl_generator_py.so
+[10.736s] -- Set runtime path of "/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/lib/libtemperature__rosidl_generator_py.so" to ""
+[10.736s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/msg/Temperature.idl
+[10.736s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/msg/Temperature.msg
+[10.736s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/ament_index/resource_index/package_run_dependencies/temperature
+[10.736s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/ament_index/resource_index/parent_prefix_path/temperature
+[10.736s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/environment/ament_prefix_path.sh
+[10.736s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/environment/ament_prefix_path.dsv
+[10.736s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/environment/path.sh
+[10.736s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/environment/path.dsv
+[10.736s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/local_setup.bash
+[10.736s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/local_setup.sh
+[10.736s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/local_setup.zsh
+[10.737s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/local_setup.dsv
+[10.738s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/package.dsv
+[10.739s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/ament_index/resource_index/packages/temperature
+[10.739s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/export_temperature__rosidl_generator_cExport.cmake
+[10.739s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/export_temperature__rosidl_generator_cExport-noconfig.cmake
+[10.740s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/export_temperature__rosidl_typesupport_fastrtps_cExport.cmake
+[10.740s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/export_temperature__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[10.741s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/temperature__rosidl_typesupport_introspection_cExport.cmake
+[10.741s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/temperature__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[10.741s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/temperature__rosidl_typesupport_cExport.cmake
+[10.741s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/temperature__rosidl_typesupport_cExport-noconfig.cmake
+[10.744s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/export_temperature__rosidl_generator_cppExport.cmake
+[10.744s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/export_temperature__rosidl_typesupport_fastrtps_cppExport.cmake
+[10.744s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/export_temperature__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[10.744s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/temperature__rosidl_typesupport_introspection_cppExport.cmake
+[10.744s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/temperature__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[10.744s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/temperature__rosidl_typesupport_cppExport.cmake
+[10.744s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/temperature__rosidl_typesupport_cppExport-noconfig.cmake
+[10.747s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/export_temperature__rosidl_generator_pyExport.cmake
+[10.748s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/export_temperature__rosidl_generator_pyExport-noconfig.cmake
+[10.748s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/rosidl_cmake-extras.cmake
+[10.748s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/ament_cmake_export_dependencies-extras.cmake
+[10.748s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/ament_cmake_export_include_directories-extras.cmake
+[10.748s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/ament_cmake_export_libraries-extras.cmake
+[10.748s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/ament_cmake_export_targets-extras.cmake
+[10.748s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[10.748s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[10.748s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/temperatureConfig.cmake
+[10.748s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/cmake/temperatureConfig-version.cmake
+[10.748s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/share/temperature/package.xml
+[10.749s] Invoked command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/temperature' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/temperature

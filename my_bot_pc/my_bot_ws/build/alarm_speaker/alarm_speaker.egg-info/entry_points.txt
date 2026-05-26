@@ -1,0 +1,3 @@
+[console_scripts]
+alarm_speaker = alarm_speaker.alarm_speaker:main
+

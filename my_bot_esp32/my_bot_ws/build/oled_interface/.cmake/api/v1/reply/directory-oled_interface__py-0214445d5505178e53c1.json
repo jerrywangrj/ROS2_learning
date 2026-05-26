@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "oled_interface__py",
+		"source" : "/home/ros2/my_bot/my_bot_esp32/my_bot_ws/build/oled_interface/oled_interface__py"
+	}
+}

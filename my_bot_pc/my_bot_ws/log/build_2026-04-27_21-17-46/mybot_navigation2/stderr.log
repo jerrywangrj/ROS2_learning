@@ -1,0 +1,18 @@
+[31mCMake Error at CMakeLists.txt:11 (find_package):
+  By not providing "Findultrasonic_distance.cmake" in CMAKE_MODULE_PATH this
+  project has asked CMake to find a package configuration file provided by
+  "ultrasonic_distance", but CMake did not find one.
+
+  Could not find a package configuration file provided by
+  "ultrasonic_distance" with any of the following names:
+
+    ultrasonic_distanceConfig.cmake
+    ultrasonic_distance-config.cmake
+
+  Add the installation prefix of "ultrasonic_distance" to CMAKE_PREFIX_PATH
+  or set "ultrasonic_distance_DIR" to a directory containing one of the above
+  files.  If "ultrasonic_distance" provides a separate development package or
+  SDK, be sure it has been installed.
+
+[0m
+gmake: *** [Makefile:226：cmake_check_build_system] 错误 1

@@ -1,0 +1,4 @@
+source;share/gas_concentration/environment/ament_prefix_path.sh
+source;share/gas_concentration/environment/library_path.sh
+source;share/gas_concentration/environment/path.sh
+source;share/gas_concentration/environment/pythonpath.sh

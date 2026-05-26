@@ -1,0 +1,56 @@
+[0.026s] Invoking command in '/home/ros2/my_bot/my_bot_esp32/my_bot_ws/build/temperature': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/my_bot/my_bot_esp32/my_bot_ws/build/temperature -- -j4 -l4
+[0.090s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[0.097s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[0.133s] [  6%] Built target ament_cmake_python_copy_temperature
+[1.090s] [  6%] Built target temperature__cpp
+[1.118s] [  9%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[1.139s] running egg_info
+[1.140s] [ 12%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[1.153s] creating temperature.egg-info
+[1.153s] writing temperature.egg-info/PKG-INFO
+[1.153s] writing dependency_links to temperature.egg-info/dependency_links.txt
+[1.153s] writing top-level names to temperature.egg-info/top_level.txt
+[1.153s] writing manifest file 'temperature.egg-info/SOURCES.txt'
+[1.166s] reading manifest file 'temperature.egg-info/SOURCES.txt'
+[1.173s] writing manifest file 'temperature.egg-info/SOURCES.txt'
+[1.173s] [ 16%] [32mBuilding C object CMakeFiles/temperature__rosidl_generator_c.dir/rosidl_generator_c/temperature/msg/detail/temperature__functions.c.o[0m
+[1.357s] [ 16%] Built target ament_cmake_python_build_temperature_egg
+[1.359s] [ 19%] [32m[1mLinking C shared library libtemperature__rosidl_generator_c.so[0m
+[1.380s] [ 22%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[1.527s] [ 22%] Built target temperature__rosidl_generator_c
+[1.585s] [ 25%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[2.015s] [ 29%] [32mBuilding CXX object CMakeFiles/temperature__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/temperature/msg/temperature__type_support.cpp.o[0m
+[2.024s] [ 32%] [32mBuilding CXX object CMakeFiles/temperature__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/temperature/msg/detail/dds_fastrtps/temperature__type_support.cpp.o[0m
+[2.191s] [ 35%] [32mBuilding CXX object CMakeFiles/temperature__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/temperature/msg/detail/temperature__type_support.cpp.o[0m
+[2.513s] [ 38%] [32mBuilding CXX object CMakeFiles/temperature__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/temperature/msg/detail/temperature__type_support_c.cpp.o[0m
+[3.266s] [ 41%] [32m[1mLinking CXX shared library libtemperature__rosidl_typesupport_cpp.so[0m
+[3.283s] [ 45%] [32m[1mLinking CXX shared library libtemperature__rosidl_typesupport_fastrtps_cpp.so[0m
+[3.462s] [ 45%] Built target temperature__rosidl_typesupport_cpp
+[3.503s] [ 48%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[3.576s] [ 48%] Built target temperature__rosidl_typesupport_fastrtps_cpp
+[3.618s] [ 51%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[3.723s] [ 54%] [32m[1mLinking CXX shared library libtemperature__rosidl_typesupport_introspection_cpp.so[0m
+[3.744s] [ 58%] [32m[1mLinking CXX shared library libtemperature__rosidl_typesupport_fastrtps_c.so[0m
+[3.929s] [ 58%] Built target temperature__rosidl_typesupport_introspection_cpp
+[3.999s] [ 58%] Built target temperature__rosidl_typesupport_fastrtps_c
+[4.113s] [ 61%] [32mBuilding C object CMakeFiles/temperature__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/temperature/msg/detail/temperature__type_support.c.o[0m
+[4.223s] [ 64%] [32mBuilding CXX object CMakeFiles/temperature__rosidl_typesupport_c.dir/rosidl_typesupport_c/temperature/msg/temperature__type_support.cpp.o[0m
+[4.237s] [ 67%] [32m[1mLinking C shared library libtemperature__rosidl_typesupport_introspection_c.so[0m
+[4.333s] [ 67%] Built target temperature__rosidl_typesupport_introspection_c
+[4.343s] [ 70%] [32m[1mLinking CXX shared library libtemperature__rosidl_typesupport_c.so[0m
+[4.427s] [ 70%] Built target temperature__rosidl_typesupport_c
+[4.466s] [ 70%] Built target temperature
+[4.522s] [ 74%] [34m[1mGenerating Python code for ROS interfaces[0m
+[5.085s] [ 74%] Built target temperature__py
+[5.108s] [ 77%] [32mBuilding C object CMakeFiles/temperature__rosidl_generator_py.dir/rosidl_generator_py/temperature/msg/_temperature_s.c.o[0m
+[5.262s] [ 80%] [32m[1mLinking C shared library rosidl_generator_py/temperature/libtemperature__rosidl_generator_py.so[0m
+[5.305s] [ 80%] Built target temperature__rosidl_generator_py
+[5.339s] [ 83%] [32mBuilding C object CMakeFiles/temperature__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/temperature/_temperature_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[5.342s] [ 87%] [32mBuilding C object CMakeFiles/temperature__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/temperature/_temperature_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[5.344s] [ 90%] [32mBuilding C object CMakeFiles/temperature__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/temperature/_temperature_s.ep.rosidl_typesupport_c.c.o[0m
+[5.479s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/temperature/temperature_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[5.565s] [ 93%] Built target temperature__rosidl_typesupport_introspection_c__pyext
+[5.566s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/temperature/temperature_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[5.630s] [100%] [32m[1mLinking C shared library rosidl_generator_py/temperature/temperature_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[5.672s] [100%] Built target temperature__rosidl_typesupport_fastrtps_c__pyext
+[5.688s] [100%] Built target temperature__rosidl_typesupport_c__pyext

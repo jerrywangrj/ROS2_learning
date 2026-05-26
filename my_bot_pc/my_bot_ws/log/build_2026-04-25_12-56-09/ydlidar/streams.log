@@ -1,0 +1,35 @@
+[0.040s] Invoking command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ydlidar': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ydlidar -- -j4 -l4
+[0.149s] [35m[1mConsolidate compiler generated dependencies of target ydlidar_client[0m
+[0.168s] [35m[1mConsolidate compiler generated dependencies of target ydlidar_node[0m
+[0.223s] [  8%] Built target ydlidar_client
+[0.296s] [100%] Built target ydlidar_node
+[0.321s] Invoked command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ydlidar' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ydlidar -- -j4 -l4
+[0.322s] Invoking command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ydlidar': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ydlidar
+[0.353s] -- Install configuration: ""
+[0.355s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/lib/ydlidar/ydlidar_node
+[0.362s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/lib/ydlidar/ydlidar_client
+[0.362s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/launch
+[0.362s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/launch/ydlidar_launch.py
+[0.362s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/launch/ydlidar.py
+[0.362s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/params
+[0.362s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/params/ydlidar.yaml
+[0.362s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/startup
+[0.362s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/startup/initenv.sh
+[0.362s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/config
+[0.362s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/config/ydlidar.rviz
+[0.364s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ament_index/resource_index/package_run_dependencies/ydlidar
+[0.364s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ament_index/resource_index/parent_prefix_path/ydlidar
+[0.364s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/environment/ament_prefix_path.sh
+[0.364s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/environment/ament_prefix_path.dsv
+[0.364s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/environment/path.sh
+[0.364s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/environment/path.dsv
+[0.364s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/local_setup.bash
+[0.364s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/local_setup.sh
+[0.364s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/local_setup.zsh
+[0.364s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/local_setup.dsv
+[0.364s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/package.dsv
+[0.368s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ament_index/resource_index/packages/ydlidar
+[0.368s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/cmake/ydlidarConfig.cmake
+[0.368s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/cmake/ydlidarConfig-version.cmake
+[0.368s] -- Up-to-date: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar/share/ydlidar/package.xml
+[0.382s] Invoked command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ydlidar' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/ydlidar

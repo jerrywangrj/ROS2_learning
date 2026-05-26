@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-918cc74970e3747c9949.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "oled_interface__py",
+					"jsonFile" : "directory-oled_interface__py-0214445d5505178e53c1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/ros2/my_bot/my_bot_esp32/my_bot_ws/build/oled_interface/oled_interface__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "oled_interface",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_oled_interface_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_oled_interface_egg-8c223718bcb0606ee7eb.json",
+					"name" : "ament_cmake_python_build_oled_interface_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_oled_interface::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_oled_interface-f99d5c05772c92c5f18e.json",
+					"name" : "ament_cmake_python_copy_oled_interface",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "oled_interface::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-oled_interface-11b727bec238b273bda3.json",
+					"name" : "oled_interface",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "oled_interface__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-oled_interface__cpp-6426e68dcdefdc313afd.json",
+					"name" : "oled_interface__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "oled_interface__py::@b82da9f102a753307d2b",
+					"jsonFile" : "target-oled_interface__py-ea677098d66e5b3cc041.json",
+					"name" : "oled_interface__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "oled_interface__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-oled_interface__rosidl_generator_c-4c8430381126054fe07a.json",
+					"name" : "oled_interface__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "oled_interface__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-oled_interface__rosidl_generator_py-6a5259142af11f21ca10.json",
+					"name" : "oled_interface__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "oled_interface__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-oled_interface__rosidl_typesupport_c-7e8df2dcc7b86d9eceb8.json",
+					"name" : "oled_interface__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "oled_interface__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-oled_interface__rosidl_typesupport_c__pyext-32ed6eecfd9ada34602b.json",
+					"name" : "oled_interface__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "oled_interface__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-oled_interface__rosidl_typesupport_cpp-0aa4fa4ab790bf2c8013.json",
+					"name" : "oled_interface__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "oled_interface__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-oled_interface__rosidl_typesupport_fastrtps_c-e4278d25319b3f1b3f5a.json",
+					"name" : "oled_interface__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "oled_interface__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-oled_interface__rosidl_typesupport_fastrtps_c__pyext-aff2b7971b9e391be191.json",
+					"name" : "oled_interface__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "oled_interface__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-oled_interface__rosidl_typesupport_fastrtps_cpp-c85773c74506904c50ce.json",
+					"name" : "oled_interface__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "oled_interface__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-oled_interface__rosidl_typesupport_introspection_c-12be9ffcda4de1fc8795.json",
+					"name" : "oled_interface__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "oled_interface__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-oled_interface__rosidl_typesupport_introspection_c__pyext-a165817530b2439e1b7b.json",
+					"name" : "oled_interface__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "oled_interface__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-oled_interface__rosidl_typesupport_introspection_cpp-b7dfcc64d686f5df71a8.json",
+					"name" : "oled_interface__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "oled_interface_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-oled_interface_uninstall-b2daef0bafd6522fd80a.json",
+					"name" : "oled_interface_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-9ef1bc0f3d93b08d2d09.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ros2/my_bot/my_bot_esp32/my_bot_ws/build/oled_interface",
+		"source" : "/home/ros2/my_bot/my_bot_esp32/my_bot_ws/extra_packages/oled_interface"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

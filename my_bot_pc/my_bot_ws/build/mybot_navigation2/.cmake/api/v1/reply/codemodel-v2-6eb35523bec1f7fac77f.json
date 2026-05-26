@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-02a610fdb2c914e64fc2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "mybot_navigation2",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "multi_point_nav::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-multi_point_nav-6015306013dfddf6bbb8.json",
+					"name" : "multi_point_nav",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mybot_navigation2_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mybot_navigation2_uninstall-64539f8d3d8fd579f86a.json",
+					"name" : "mybot_navigation2_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ultrasonic::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ultrasonic-a8734566ceed3d2a7cc8.json",
+					"name" : "ultrasonic",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-80b69f005f976767d036.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2",
+		"source" : "/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/mybot_navigation2"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

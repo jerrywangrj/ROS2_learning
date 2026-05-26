@@ -1,0 +1,34 @@
+[0.693s] Invoking command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/alarm_speaker': AMENT_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/gas_concentration:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/gas_concentration LD_LIBRARY_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/lib:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/gas_concentration/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/alarm_speaker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker/lib/python3.10/site-packages:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/gas_concentration/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/alarm_speaker build --build-base /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/alarm_speaker/build install --record /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/alarm_speaker/install.log --single-version-externally-managed install_data
+[0.895s] running egg_info
+[0.896s] creating ../../build/alarm_speaker/alarm_speaker.egg-info
+[0.896s] writing ../../build/alarm_speaker/alarm_speaker.egg-info/PKG-INFO
+[0.896s] writing dependency_links to ../../build/alarm_speaker/alarm_speaker.egg-info/dependency_links.txt
+[0.896s] writing entry points to ../../build/alarm_speaker/alarm_speaker.egg-info/entry_points.txt
+[0.897s] writing requirements to ../../build/alarm_speaker/alarm_speaker.egg-info/requires.txt
+[0.897s] writing top-level names to ../../build/alarm_speaker/alarm_speaker.egg-info/top_level.txt
+[0.897s] writing manifest file '../../build/alarm_speaker/alarm_speaker.egg-info/SOURCES.txt'
+[0.898s] reading manifest file '../../build/alarm_speaker/alarm_speaker.egg-info/SOURCES.txt'
+[0.898s] adding license file 'LICENSE'
+[0.898s] writing manifest file '../../build/alarm_speaker/alarm_speaker.egg-info/SOURCES.txt'
+[0.899s] running build
+[0.899s] running build_py
+[0.899s] creating /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/alarm_speaker/build
+[0.899s] creating /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/alarm_speaker/build/lib
+[0.899s] creating /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/alarm_speaker/build/lib/alarm_speaker
+[0.899s] copying alarm_speaker/__init__.py -> /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/alarm_speaker/build/lib/alarm_speaker
+[0.899s] running install
+[0.899s] running install_lib
+[0.900s] creating /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker/lib/python3.10/site-packages/alarm_speaker
+[0.900s] copying /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/alarm_speaker/build/lib/alarm_speaker/__init__.py -> /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker/lib/python3.10/site-packages/alarm_speaker
+[0.900s] byte-compiling /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker/lib/python3.10/site-packages/alarm_speaker/__init__.py to __init__.cpython-310.pyc
+[0.901s] running install_data
+[0.901s] creating /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker/share/ament_index
+[0.901s] creating /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker/share/ament_index/resource_index
+[0.901s] creating /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker/share/ament_index/resource_index/packages
+[0.901s] copying resource/alarm_speaker -> /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker/share/ament_index/resource_index/packages
+[0.901s] copying package.xml -> /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker/share/alarm_speaker
+[0.901s] running install_egg_info
+[0.902s] Copying ../../build/alarm_speaker/alarm_speaker.egg-info to /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker/lib/python3.10/site-packages/alarm_speaker-0.0.0-py3.10.egg-info
+[0.903s] running install_scripts
+[0.921s] writing list of installed files to '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/alarm_speaker/install.log'
+[0.946s] Invoked command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/alarm_speaker' returned '0': AMENT_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/gas_concentration:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/gas_concentration LD_LIBRARY_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/lib:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/gas_concentration/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/alarm_speaker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker/lib/python3.10/site-packages:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature/local/lib/python3.10/dist-packages:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/gas_concentration/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/alarm_speaker build --build-base /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/alarm_speaker/build install --record /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/alarm_speaker/install.log --single-version-externally-managed install_data

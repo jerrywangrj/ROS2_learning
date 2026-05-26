@@ -1,0 +1,30 @@
+[0.016s] Invoking command in '/home/ros2/my_bot/my_bot_esp32/my_bot_ws/extra_packages/build/oled_interface': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/my_bot/my_bot_esp32/my_bot_ws/extra_packages/oled_interface -DCMAKE_INSTALL_PREFIX=/home/ros2/my_bot/my_bot_esp32/my_bot_ws/extra_packages/install/oled_interface
+[0.137s] -- The C compiler identification is GNU 11.4.0
+[0.194s] -- The CXX compiler identification is GNU 11.4.0
+[0.204s] -- Detecting C compiler ABI info
+[0.275s] -- Detecting C compiler ABI info - done
+[0.280s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.281s] -- Detecting C compile features
+[0.281s] -- Detecting C compile features - done
+[0.283s] -- Detecting CXX compiler ABI info
+[0.376s] -- Detecting CXX compiler ABI info - done
+[0.380s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.380s] -- Detecting CXX compile features
+[0.381s] -- Detecting CXX compile features - done
+[0.385s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.517s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.594s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.596s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.604s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.643s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.830s] [31mCMake Error at /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:229 (message):
+[0.830s]   Packages installing interfaces must include
+[0.830s]   '<member_of_group>rosidl_interface_packages</member_of_group>' in their
+[0.830s]   package.xml
+[0.830s] Call Stack (most recent call first):
+[0.830s]   CMakeLists.txt:15 (rosidl_generate_interfaces)
+[0.831s] 
+[0.831s] [0m
+[0.832s] -- Configuring incomplete, errors occurred!
+[0.832s] See also "/home/ros2/my_bot/my_bot_esp32/my_bot_ws/extra_packages/build/oled_interface/CMakeFiles/CMakeOutput.log".
+[0.840s] Invoked command in '/home/ros2/my_bot/my_bot_esp32/my_bot_ws/extra_packages/build/oled_interface' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/my_bot/my_bot_esp32/my_bot_ws/extra_packages/oled_interface -DCMAKE_INSTALL_PREFIX=/home/ros2/my_bot/my_bot_esp32/my_bot_ws/extra_packages/install/oled_interface

@@ -1,0 +1,9 @@
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_description/CMakeFiles/uninstall.dir
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_description/CMakeFiles/mybot_description_uninstall.dir
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_description/CMakeFiles/test.dir
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_description/CMakeFiles/edit_cache.dir
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_description/CMakeFiles/rebuild_cache.dir
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_description/CMakeFiles/list_install_components.dir
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_description/CMakeFiles/install.dir
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_description/CMakeFiles/install/local.dir
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_description/CMakeFiles/install/strip.dir

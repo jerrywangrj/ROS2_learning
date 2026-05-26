@@ -1,0 +1,1 @@
+Invoking command in '/home/ros2/my_bot/my_bot_esp32/my_bot_ws/build/temperature': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/my_bot/my_bot_esp32/my_bot_ws/extra_packages/temperature -DCMAKE_INSTALL_PREFIX=/home/ros2/my_bot/my_bot_esp32/my_bot_ws/install/temperature

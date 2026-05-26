@@ -1,0 +1,4 @@
+[01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/mybot_navigation2/src/navigation.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/mybot_navigation2/src/navigation.cpp:94:5:[m[K [01;35m[Kwarning: [m[Klabel ‘[01m[Krclcpp[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-label-Wunused-label]8;;[m[K]
+   94 |     [01;35m[Krclcpp[m[K:spin_some(node);
+      |     [01;35m[K^~~~~~[m[K

@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-39b84da9ea12fa1b87ec.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "temperature__py",
+					"jsonFile" : "directory-temperature__py-d54037e5fe7ab1c4246c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/temperature/temperature__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "temperature",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_temperature_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_temperature_egg-bd6f00af7b92cd96a61e.json",
+					"name" : "ament_cmake_python_build_temperature_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_temperature::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_temperature-0a82104fe717bda9b82e.json",
+					"name" : "ament_cmake_python_copy_temperature",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "temperature::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-temperature-83192a43dafd1c31e9dc.json",
+					"name" : "temperature",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "temperature__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-temperature__cpp-12a44a5455343b08e2d7.json",
+					"name" : "temperature__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "temperature__py::@f6410462bc4e2edde2d5",
+					"jsonFile" : "target-temperature__py-56fcbcb0ab830527b73d.json",
+					"name" : "temperature__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "temperature__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-temperature__rosidl_generator_c-7c253621939ef331b458.json",
+					"name" : "temperature__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "temperature__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-temperature__rosidl_generator_py-91ad23db37d80af52185.json",
+					"name" : "temperature__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "temperature__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-temperature__rosidl_typesupport_c-733be716686be1aab329.json",
+					"name" : "temperature__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "temperature__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-temperature__rosidl_typesupport_c__pyext-cfe1ee68b09ec3f1e339.json",
+					"name" : "temperature__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "temperature__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-temperature__rosidl_typesupport_cpp-08b7ea918d2de0914cf7.json",
+					"name" : "temperature__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "temperature__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-temperature__rosidl_typesupport_fastrtps_c-df833c68d6446a8c73d3.json",
+					"name" : "temperature__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "temperature__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-temperature__rosidl_typesupport_fastrtps_c__pyext-8e211ae4354a8ef32339.json",
+					"name" : "temperature__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "temperature__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-temperature__rosidl_typesupport_fastrtps_cpp-668fb774203c40f29737.json",
+					"name" : "temperature__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "temperature__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-temperature__rosidl_typesupport_introspection_c-620162e85b00a3cbd5fc.json",
+					"name" : "temperature__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "temperature__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-temperature__rosidl_typesupport_introspection_c__pyext-914299b0a4a180c638e5.json",
+					"name" : "temperature__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "temperature__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-temperature__rosidl_typesupport_introspection_cpp-9e577291980e69ea82f3.json",
+					"name" : "temperature__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "temperature_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-temperature_uninstall-b50f88161251a40470c9.json",
+					"name" : "temperature_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-0fe817d67347c51494e3.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/temperature",
+		"source" : "/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/temperature"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

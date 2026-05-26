@@ -1,0 +1,36 @@
+[0.033s] Invoking command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2': CMAKE_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_description:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_bringup:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/gas_concentration:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ros_serial2wifi:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs:/opt/ros/humble /usr/bin/cmake --build /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2 -- -j4 -l4
+[0.159s] [35m[1mConsolidate compiler generated dependencies of target ultrasonic[0m
+[0.213s] [ 50%] [32mBuilding CXX object CMakeFiles/ultrasonic.dir/src/ultrasonic.cpp.o[0m
+[2.753s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/mybot_navigation2/src/ultrasonic.cpp:16:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kultra_sub_[m[K’ does not name a type
+[2.753s]    16 |     [01;31m[Kultra_sub_[m[K = this->create_subscription<ultrasonic_distance::msg::Distancemessage>("/ultrasoinc",
+[2.753s]       |     [01;31m[K^~~~~~~~~~[m[K
+[2.755s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/mybot_navigation2/src/ultrasonic.cpp:20:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kcmd_vel_raw_sub_[m[K’ does not name a type
+[2.755s]    20 |     [01;31m[Kcmd_vel_raw_sub_[m[K = this->create_subscription<geometry_msgs::msg::Twist>("/cmd_vel_raw",
+[2.755s]       |     [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[2.756s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/mybot_navigation2/src/ultrasonic.cpp:24:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kcmd_vel_pub_[m[K’ does not name a type
+[2.756s]    24 |     [01;31m[Kcmd_vel_pub_[m[K = this->create_publisher<geometry_msgs::msg::Twist>("cmd_vel",
+[2.756s]       |     [01;31m[K^~~~~~~~~~~~[m[K
+[2.830s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/mybot_navigation2/src/ultrasonic.cpp:[m[K In member function ‘[01m[Kvoid UltrasonicGuardNode::ultra_callback(ultrasonic_distance::msg::Distancemessage_<std::allocator<void> >::SharedPtr)[m[K’:
+[2.830s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/mybot_navigation2/src/ultrasonic.cpp:31:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing element_type = struct ultrasonic_distance::msg::Distancemessage_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct ultrasonic_distance::msg::Distancemessage_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kdata[m[K’
+[2.830s]    31 |         front_dist_ = msg->[01;31m[Kdata[m[K;
+[2.831s]       |                            [01;31m[K^~~~[m[K
+[2.833s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[2.833s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[2.833s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[2.833s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[2.833s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[2.833s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[2.833s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[2.833s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[2.833s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[2.833s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[2.833s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[2.833s]                  from [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/mybot_navigation2/src/ultrasonic.cpp:1[m[K:
+[2.833s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/mybot_navigation2/src/ultrasonic.cpp:[m[K In member function ‘[01m[Kvoid UltrasonicGuardNode::cmd_callback(geometry_msgs::msg::Twist_<std::allocator<void> >::SharedPtr)[m[K’:
+[2.833s] [01m[K/home/ros2/my_bot/my_bot_pc/my_bot_ws/src/mybot_navigation2/src/ultrasonic.cpp:49:44:[m[K [01;35m[Kwarning: [m[Ktoo many arguments for format [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat-extra-args-Wformat-extra-args]8;;[m[K]
+[2.833s]    49 |             RCLCPP_WARN(this->get_logger(),[01;35m[K"Slow mode,front dist: &.2f m"[m[K,front_dist_);
+[2.833s]       |                                            [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.341s] gmake[2]: *** [CMakeFiles/ultrasonic.dir/build.make:76：CMakeFiles/ultrasonic.dir/src/ultrasonic.cpp.o] 错误 1
+[3.341s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/ultrasonic.dir/all] 错误 2
+[3.341s] gmake: *** [Makefile:146：all] 错误 2
+[3.344s] Invoked command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2' returned '2': CMAKE_PREFIX_PATH=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ultrasonic_distance:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ydlidar:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/temperature:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_navigation2:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_description:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_bringup:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_agent:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/gas_concentration:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/alarm_speaker:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/ros_serial2wifi:/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/micro_ros_msgs:/opt/ros/humble /usr/bin/cmake --build /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_navigation2 -- -j4 -l4

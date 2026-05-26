@@ -1,0 +1,10 @@
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_bringup/CMakeFiles/uninstall.dir
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_bringup/CMakeFiles/mybot_bringup_uninstall.dir
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_bringup/CMakeFiles/odom2tf.dir
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_bringup/CMakeFiles/test.dir
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_bringup/CMakeFiles/edit_cache.dir
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_bringup/CMakeFiles/rebuild_cache.dir
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_bringup/CMakeFiles/list_install_components.dir
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_bringup/CMakeFiles/install.dir
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_bringup/CMakeFiles/install/local.dir
+/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_bringup/CMakeFiles/install/strip.dir

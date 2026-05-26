@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-8918af315cc6b1b8ad4c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "ultrasonic_distance__py",
+					"jsonFile" : "directory-ultrasonic_distance__py-f8e91267cc91dd51f652.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/ros2/my_bot/my_bot_esp32/my_bot_ws/build/ultrasonic_distance/ultrasonic_distance__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "ultrasonic_distance",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_ultrasonic_distance_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_ultrasonic_distance_egg-d905ecc13237b21bfa2b.json",
+					"name" : "ament_cmake_python_build_ultrasonic_distance_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_ultrasonic_distance::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_ultrasonic_distance-cea75992b9c4d65ae28b.json",
+					"name" : "ament_cmake_python_copy_ultrasonic_distance",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ultrasonic_distance::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ultrasonic_distance-47447d33f32a6511741c.json",
+					"name" : "ultrasonic_distance",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ultrasonic_distance__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ultrasonic_distance__cpp-523b58e5279890b2345b.json",
+					"name" : "ultrasonic_distance__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ultrasonic_distance__py::@a3a39d2f3e71a0c2b91b",
+					"jsonFile" : "target-ultrasonic_distance__py-e6464b9497d53c28503a.json",
+					"name" : "ultrasonic_distance__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ultrasonic_distance__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ultrasonic_distance__rosidl_generator_c-b57863b5ebc31b732ac8.json",
+					"name" : "ultrasonic_distance__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ultrasonic_distance__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ultrasonic_distance__rosidl_generator_py-aaf6bd38b942b2b0a775.json",
+					"name" : "ultrasonic_distance__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ultrasonic_distance__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ultrasonic_distance__rosidl_typesupport_c-986f36f2390be27c7870.json",
+					"name" : "ultrasonic_distance__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ultrasonic_distance__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ultrasonic_distance__rosidl_typesupport_c__pyext-27e1281a46679ef7cb55.json",
+					"name" : "ultrasonic_distance__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ultrasonic_distance__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ultrasonic_distance__rosidl_typesupport_cpp-1e13e92296d522d0a8c2.json",
+					"name" : "ultrasonic_distance__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ultrasonic_distance__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ultrasonic_distance__rosidl_typesupport_fastrtps_c-febea02cc2f8be72ba8e.json",
+					"name" : "ultrasonic_distance__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ultrasonic_distance__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ultrasonic_distance__rosidl_typesupport_fastrtps_c__pyext-5e9ef751ae17d58a1467.json",
+					"name" : "ultrasonic_distance__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ultrasonic_distance__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ultrasonic_distance__rosidl_typesupport_fastrtps_cpp-0d3c9b280f05a2aaf918.json",
+					"name" : "ultrasonic_distance__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ultrasonic_distance__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ultrasonic_distance__rosidl_typesupport_introspection_c-c050b8453320fa1cda1c.json",
+					"name" : "ultrasonic_distance__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ultrasonic_distance__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ultrasonic_distance__rosidl_typesupport_introspection_c__pyext-98bdc2d370ee78f805fe.json",
+					"name" : "ultrasonic_distance__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ultrasonic_distance__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ultrasonic_distance__rosidl_typesupport_introspection_cpp-798ab75512c4050c6cc9.json",
+					"name" : "ultrasonic_distance__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ultrasonic_distance_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ultrasonic_distance_uninstall-9de2ea4e3062a78d90b4.json",
+					"name" : "ultrasonic_distance_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-117e819250ebfb60ea35.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ros2/my_bot/my_bot_esp32/my_bot_ws/build/ultrasonic_distance",
+		"source" : "/home/ros2/my_bot/my_bot_esp32/my_bot_ws/extra_packages/ultrasonic_distance"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

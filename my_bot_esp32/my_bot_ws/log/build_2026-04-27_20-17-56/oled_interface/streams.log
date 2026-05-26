@@ -1,0 +1,56 @@
+[0.023s] Invoking command in '/home/ros2/my_bot/my_bot_esp32/my_bot_ws/build/oled_interface': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/my_bot/my_bot_esp32/my_bot_ws/build/oled_interface -- -j4 -l4
+[0.095s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[0.106s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[0.140s] [  6%] Built target ament_cmake_python_copy_oled_interface
+[0.596s] [  6%] Built target oled_interface__cpp
+[0.623s] [  9%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[0.657s] [ 12%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[0.890s] running egg_info
+[0.890s] creating oled_interface.egg-info
+[0.890s] writing oled_interface.egg-info/PKG-INFO
+[0.890s] writing dependency_links to oled_interface.egg-info/dependency_links.txt
+[0.890s] writing top-level names to oled_interface.egg-info/top_level.txt
+[0.890s] writing manifest file 'oled_interface.egg-info/SOURCES.txt'
+[0.900s] reading manifest file 'oled_interface.egg-info/SOURCES.txt'
+[0.900s] writing manifest file 'oled_interface.egg-info/SOURCES.txt'
+[0.973s] [ 12%] Built target ament_cmake_python_build_oled_interface_egg
+[0.992s] [ 16%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[1.101s] [ 19%] [32mBuilding C object CMakeFiles/oled_interface__rosidl_generator_c.dir/rosidl_generator_c/oled_interface/srv/detail/oled_control__functions.c.o[0m
+[1.285s] [ 22%] [32mBuilding CXX object CMakeFiles/oled_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/oled_interface/srv/oled_control__type_support.cpp.o[0m
+[1.297s] [ 25%] [32m[1mLinking C shared library liboled_interface__rosidl_generator_c.so[0m
+[1.443s] [ 25%] Built target oled_interface__rosidl_generator_c
+[1.484s] [ 29%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[1.581s] [ 32%] [32mBuilding CXX object CMakeFiles/oled_interface__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/oled_interface/srv/detail/oled_control__type_support.cpp.o[0m
+[1.738s] [ 35%] [32mBuilding CXX object CMakeFiles/oled_interface__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/oled_interface/srv/detail/dds_fastrtps/oled_control__type_support.cpp.o[0m
+[2.221s] [ 38%] [32m[1mLinking CXX shared library liboled_interface__rosidl_typesupport_cpp.so[0m
+[2.429s] [ 38%] Built target oled_interface__rosidl_typesupport_cpp
+[2.454s] [ 41%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[2.470s] [ 45%] [32mBuilding CXX object CMakeFiles/oled_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/oled_interface/srv/detail/oled_control__type_support_c.cpp.o[0m
+[3.159s] [ 48%] [32m[1mLinking CXX shared library liboled_interface__rosidl_typesupport_introspection_cpp.so[0m
+[3.167s] [ 51%] [32m[1mLinking CXX shared library liboled_interface__rosidl_typesupport_fastrtps_cpp.so[0m
+[3.271s] [ 54%] [32mBuilding C object CMakeFiles/oled_interface__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/oled_interface/srv/detail/oled_control__type_support.c.o[0m
+[3.437s] [ 58%] [32m[1mLinking C shared library liboled_interface__rosidl_typesupport_introspection_c.so[0m
+[3.478s] [ 58%] Built target oled_interface__rosidl_typesupport_introspection_cpp
+[3.527s] [ 61%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[3.545s] [ 61%] Built target oled_interface__rosidl_typesupport_introspection_c
+[3.580s] [ 61%] Built target oled_interface__rosidl_typesupport_fastrtps_cpp
+[3.705s] [ 64%] [32m[1mLinking CXX shared library liboled_interface__rosidl_typesupport_fastrtps_c.so[0m
+[3.996s] [ 64%] Built target oled_interface__rosidl_typesupport_fastrtps_c
+[4.234s] [ 67%] [32mBuilding CXX object CMakeFiles/oled_interface__rosidl_typesupport_c.dir/rosidl_typesupport_c/oled_interface/srv/oled_control__type_support.cpp.o[0m
+[4.342s] [ 70%] [32m[1mLinking CXX shared library liboled_interface__rosidl_typesupport_c.so[0m
+[4.458s] [ 70%] Built target oled_interface__rosidl_typesupport_c
+[4.513s] [ 70%] Built target oled_interface
+[4.559s] [ 74%] [34m[1mGenerating Python code for ROS interfaces[0m
+[5.118s] [ 74%] Built target oled_interface__py
+[5.147s] [ 77%] [32mBuilding C object CMakeFiles/oled_interface__rosidl_generator_py.dir/rosidl_generator_py/oled_interface/srv/_oled_control_s.c.o[0m
+[5.269s] [ 80%] [32m[1mLinking C shared library rosidl_generator_py/oled_interface/liboled_interface__rosidl_generator_py.so[0m
+[5.310s] [ 80%] Built target oled_interface__rosidl_generator_py
+[5.347s] [ 83%] [32mBuilding C object CMakeFiles/oled_interface__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/oled_interface/_oled_interface_s.ep.rosidl_typesupport_c.c.o[0m
+[5.348s] [ 87%] [32mBuilding C object CMakeFiles/oled_interface__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/oled_interface/_oled_interface_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[5.348s] [ 90%] [32mBuilding C object CMakeFiles/oled_interface__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/oled_interface/_oled_interface_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[5.499s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/oled_interface/oled_interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[5.506s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/oled_interface/oled_interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[5.600s] [ 96%] Built target oled_interface__rosidl_typesupport_introspection_c__pyext
+[5.610s] [ 96%] Built target oled_interface__rosidl_typesupport_c__pyext
+[5.659s] [100%] [32m[1mLinking C shared library rosidl_generator_py/oled_interface/oled_interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[5.716s] [100%] Built target oled_interface__rosidl_typesupport_fastrtps_c__pyext

@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "ultrasonic_distance__py",
+		"source" : "/home/ros2/my_bot/my_bot_esp32/my_bot_ws/extra_packages/build/ultrasonic_distance/ultrasonic_distance__py"
+	}
+}

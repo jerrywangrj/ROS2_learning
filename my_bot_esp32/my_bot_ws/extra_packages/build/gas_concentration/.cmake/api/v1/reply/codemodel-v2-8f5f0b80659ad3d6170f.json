@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-6246ee76ac8bdb23f080.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "gas_concentration__py",
+					"jsonFile" : "directory-gas_concentration__py-7bc6d2f5885b868660f1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/ros2/my_bot/my_bot_esp32/my_bot_ws/extra_packages/build/gas_concentration/gas_concentration__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "gas_concentration",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_gas_concentration_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_gas_concentration_egg-4171cae3db0d5cde55c7.json",
+					"name" : "ament_cmake_python_build_gas_concentration_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_gas_concentration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_gas_concentration-4790acfa960dadcbb56a.json",
+					"name" : "ament_cmake_python_copy_gas_concentration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gas_concentration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gas_concentration-4afa73b1b8e2d2005ca6.json",
+					"name" : "gas_concentration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gas_concentration__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gas_concentration__cpp-30581b45b52da7186cda.json",
+					"name" : "gas_concentration__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "gas_concentration__py::@290416c3d30944bfc0ac",
+					"jsonFile" : "target-gas_concentration__py-1b6caff680a9709ed0d5.json",
+					"name" : "gas_concentration__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gas_concentration__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gas_concentration__rosidl_generator_c-9e3e3c9fffa5e6a6605f.json",
+					"name" : "gas_concentration__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gas_concentration__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gas_concentration__rosidl_generator_py-8ccb0caca4d4d65695c1.json",
+					"name" : "gas_concentration__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gas_concentration__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gas_concentration__rosidl_typesupport_c-e2d09e10db4036ec37f5.json",
+					"name" : "gas_concentration__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gas_concentration__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gas_concentration__rosidl_typesupport_c__pyext-fe8a8fa0755754bf60b9.json",
+					"name" : "gas_concentration__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gas_concentration__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gas_concentration__rosidl_typesupport_cpp-d739b5bdba33e305a3a2.json",
+					"name" : "gas_concentration__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gas_concentration__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gas_concentration__rosidl_typesupport_fastrtps_c-41f177b2880a49f993cf.json",
+					"name" : "gas_concentration__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gas_concentration__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gas_concentration__rosidl_typesupport_fastrtps_c__pyext-c60c3e5ecd30219523e3.json",
+					"name" : "gas_concentration__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gas_concentration__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gas_concentration__rosidl_typesupport_fastrtps_cpp-9776d8b755566d40c706.json",
+					"name" : "gas_concentration__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gas_concentration__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gas_concentration__rosidl_typesupport_introspection_c-c1e20b9e39c301b8935d.json",
+					"name" : "gas_concentration__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gas_concentration__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gas_concentration__rosidl_typesupport_introspection_c__pyext-2670f1132d2c912238e7.json",
+					"name" : "gas_concentration__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gas_concentration__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gas_concentration__rosidl_typesupport_introspection_cpp-cedfc68e02f5f3af34a3.json",
+					"name" : "gas_concentration__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gas_concentration_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gas_concentration_uninstall-8912bcb71b73a43d373d.json",
+					"name" : "gas_concentration_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-05d3352600044323494d.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ros2/my_bot/my_bot_esp32/my_bot_ws/extra_packages/build/gas_concentration",
+		"source" : "/home/ros2/my_bot/my_bot_esp32/my_bot_ws/extra_packages/gas_concentration"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

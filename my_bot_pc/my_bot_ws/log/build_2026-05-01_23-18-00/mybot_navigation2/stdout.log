@@ -1,0 +1,4 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/navigation.dir/src/navigation.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/ultrasonic.dir/src/ultrasonic.cpp.o[0m
+[ 75%] [32m[1mLinking CXX executable ultrasonic[0m
+[ 75%] Built target ultrasonic

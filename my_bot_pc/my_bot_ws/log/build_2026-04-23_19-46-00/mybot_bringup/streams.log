@@ -1,0 +1,76 @@
+[0.023s] Invoking command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_bringup': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/my_bot/my_bot_pc/my_bot_ws/src/mybot_bringup -DCMAKE_INSTALL_PREFIX=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_bringup
+[0.150s] -- The C compiler identification is GNU 11.4.0
+[0.238s] -- The CXX compiler identification is GNU 11.4.0
+[0.252s] -- Detecting C compiler ABI info
+[0.323s] -- Detecting C compiler ABI info - done
+[0.330s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.330s] -- Detecting C compile features
+[0.332s] -- Detecting C compile features - done
+[0.340s] -- Detecting CXX compiler ABI info
+[0.427s] -- Detecting CXX compiler ABI info - done
+[0.436s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.437s] -- Detecting CXX compile features
+[0.437s] -- Detecting CXX compile features - done
+[0.447s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.593s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.710s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[0.754s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.758s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.766s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.777s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.795s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.867s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.873s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.009s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.047s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.097s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.107s] -- Looking for pthread.h
+[1.214s] -- Looking for pthread.h - found
+[1.214s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.317s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.321s] -- Found Threads: TRUE  
+[1.396s] -- Found tf2: 0.25.13 (/opt/ros/humble/share/tf2/cmake)
+[1.419s] -- Found tf2_ros: 0.25.13 (/opt/ros/humble/share/tf2_ros/cmake)
+[1.507s] -- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[1.526s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.598s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.599s] -- Configured cppcheck include dirs: 
+[1.599s] -- Configured cppcheck exclude dirs and/or files: 
+[1.599s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.600s] -- Added test 'lint_cmake' to check CMake code style
+[1.600s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.603s] -- Added test 'uncrustify' to check C / C++ code style
+[1.603s] -- Configured uncrustify additional arguments: 
+[1.603s] -- Added test 'xmllint' to check XML markup files
+[1.605s] -- Configuring done
+[1.627s] -- Generating done
+[1.633s] -- Build files have been written to: /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_bringup
+[1.650s] Invoked command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_bringup' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/my_bot/my_bot_pc/my_bot_ws/src/mybot_bringup -DCMAKE_INSTALL_PREFIX=/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_bringup
+[1.653s] Invoking command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_bringup': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_bringup -- -j4 -l4
+[1.737s] [ 50%] [32mBuilding CXX object CMakeFiles/odom2tf.dir/src/odom2tf.cpp.o[0m
+[21.824s] [100%] [32m[1mLinking CXX executable odom2tf[0m
+[22.541s] [100%] Built target odom2tf
+[22.588s] Invoked command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_bringup' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_bringup -- -j4 -l4
+[22.591s] Invoking command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_bringup': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_bringup
+[22.604s] -- Install configuration: ""
+[22.605s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_bringup/lib/mybot_bringup/odom2tf
+[22.612s] -- Set runtime path of "/home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_bringup/lib/mybot_bringup/odom2tf" to ""
+[22.612s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_bringup/share/mybot_bringup/launch
+[22.613s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_bringup/share/mybot_bringup/launch/urdf2tf.launch.py
+[22.614s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_bringup/share/mybot_bringup/launch/bringup.launch.py
+[22.618s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_bringup/share/ament_index/resource_index/package_run_dependencies/mybot_bringup
+[22.624s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_bringup/share/ament_index/resource_index/parent_prefix_path/mybot_bringup
+[22.625s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_bringup/share/mybot_bringup/environment/ament_prefix_path.sh
+[22.625s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_bringup/share/mybot_bringup/environment/ament_prefix_path.dsv
+[22.627s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_bringup/share/mybot_bringup/environment/path.sh
+[22.627s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_bringup/share/mybot_bringup/environment/path.dsv
+[22.630s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_bringup/share/mybot_bringup/local_setup.bash
+[22.631s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_bringup/share/mybot_bringup/local_setup.sh
+[22.634s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_bringup/share/mybot_bringup/local_setup.zsh
+[22.635s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_bringup/share/mybot_bringup/local_setup.dsv
+[22.636s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_bringup/share/mybot_bringup/package.dsv
+[22.637s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_bringup/share/ament_index/resource_index/packages/mybot_bringup
+[22.638s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_bringup/share/mybot_bringup/cmake/mybot_bringupConfig.cmake
+[22.638s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_bringup/share/mybot_bringup/cmake/mybot_bringupConfig-version.cmake
+[22.639s] -- Installing: /home/ros2/my_bot/my_bot_pc/my_bot_ws/install/mybot_bringup/share/mybot_bringup/package.xml
+[22.644s] Invoked command in '/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_bringup' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/my_bot/my_bot_pc/my_bot_ws/build/mybot_bringup

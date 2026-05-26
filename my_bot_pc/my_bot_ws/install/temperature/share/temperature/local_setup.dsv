@@ -1,0 +1,4 @@
+source;share/temperature/environment/ament_prefix_path.sh
+source;share/temperature/environment/library_path.sh
+source;share/temperature/environment/path.sh
+source;share/temperature/environment/pythonpath.sh

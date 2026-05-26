@@ -1,0 +1,109 @@
+// generated from rosidl_generator_cpp/resource/idl__traits.hpp.em
+// with input from ultrasonic_distance:msg/Distancemessage.idl
+// generated code does not contain a copyright notice
+
+#ifndef ULTRASONIC_DISTANCE__MSG__DETAIL__DISTANCEMESSAGE__TRAITS_HPP_
+#define ULTRASONIC_DISTANCE__MSG__DETAIL__DISTANCEMESSAGE__TRAITS_HPP_
+
+#include <stdint.h>
+
+#include <sstream>
+#include <string>
+#include <type_traits>
+
+#include "ultrasonic_distance/msg/detail/distancemessage__struct.hpp"
+#include "rosidl_runtime_cpp/traits.hpp"
+
+namespace ultrasonic_distance
+{
+
+namespace msg
+{
+
+inline void to_flow_style_yaml(
+  const Distancemessage & msg,
+  std::ostream & out)
+{
+  out << "{";
+  // member: distance
+  {
+    out << "distance: ";
+    rosidl_generator_traits::value_to_yaml(msg.distance, out);
+  }
+  out << "}";
+}  // NOLINT(readability/fn_size)
+
+inline void to_block_style_yaml(
+  const Distancemessage & msg,
+  std::ostream & out, size_t indentation = 0)
+{
+  // member: distance
+  {
+    if (indentation > 0) {
+      out << std::string(indentation, ' ');
+    }
+    out << "distance: ";
+    rosidl_generator_traits::value_to_yaml(msg.distance, out);
+    out << "\n";
+  }
+}  // NOLINT(readability/fn_size)
+
+inline std::string to_yaml(const Distancemessage & msg, bool use_flow_style = false)
+{
+  std::ostringstream out;
+  if (use_flow_style) {
+    to_flow_style_yaml(msg, out);
+  } else {
+    to_block_style_yaml(msg, out);
+  }
+  return out.str();
+}
+
+}  // namespace msg
+
+}  // namespace ultrasonic_distance
+
+namespace rosidl_generator_traits
+{
+
+[[deprecated("use ultrasonic_distance::msg::to_block_style_yaml() instead")]]
+inline void to_yaml(
+  const ultrasonic_distance::msg::Distancemessage & msg,
+  std::ostream & out, size_t indentation = 0)
+{
+  ultrasonic_distance::msg::to_block_style_yaml(msg, out, indentation);
+}
+
+[[deprecated("use ultrasonic_distance::msg::to_yaml() instead")]]
+inline std::string to_yaml(const ultrasonic_distance::msg::Distancemessage & msg)
+{
+  return ultrasonic_distance::msg::to_yaml(msg);
+}
+
+template<>
+inline const char * data_type<ultrasonic_distance::msg::Distancemessage>()
+{
+  return "ultrasonic_distance::msg::Distancemessage";
+}
+
+template<>
+inline const char * name<ultrasonic_distance::msg::Distancemessage>()
+{
+  return "ultrasonic_distance/msg/Distancemessage";
+}
+
+template<>
+struct has_fixed_size<ultrasonic_distance::msg::Distancemessage>
+  : std::integral_constant<bool, true> {};
+
+template<>
+struct has_bounded_size<ultrasonic_distance::msg::Distancemessage>
+  : std::integral_constant<bool, true> {};
+
+template<>
+struct is_message<ultrasonic_distance::msg::Distancemessage>
+  : std::true_type {};
+
+}  // namespace rosidl_generator_traits
+
+#endif  // ULTRASONIC_DISTANCE__MSG__DETAIL__DISTANCEMESSAGE__TRAITS_HPP_

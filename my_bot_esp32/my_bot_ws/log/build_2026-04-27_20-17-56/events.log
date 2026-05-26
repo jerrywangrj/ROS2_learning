@@ -1,0 +1,274 @@
+[0.000000] (-) TimerEvent: {}
+[0.000385] (gas_concentration) JobQueued: {'identifier': 'gas_concentration', 'dependencies': OrderedDict()}
+[0.000618] (oled_interface) JobQueued: {'identifier': 'oled_interface', 'dependencies': OrderedDict()}
+[0.000749] (temperature) JobQueued: {'identifier': 'temperature', 'dependencies': OrderedDict()}
+[0.000799] (ultrasonic_distance) JobQueued: {'identifier': 'ultrasonic_distance', 'dependencies': OrderedDict()}
+[0.000834] (gas_concentration) JobStarted: {'identifier': 'gas_concentration'}
+[0.005632] (oled_interface) JobStarted: {'identifier': 'oled_interface'}
+[0.010588] (temperature) JobStarted: {'identifier': 'temperature'}
+[0.015884] (ultrasonic_distance) JobStarted: {'identifier': 'ultrasonic_distance'}
+[0.020163] (gas_concentration) JobProgress: {'identifier': 'gas_concentration', 'progress': 'cmake'}
+[0.021754] (gas_concentration) JobProgress: {'identifier': 'gas_concentration', 'progress': 'build'}
+[0.021841] (gas_concentration) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ros2/my_bot/my_bot_esp32/my_bot_ws/build/gas_concentration', '--', '-j4', '-l4'], 'cwd': '/home/ros2/my_bot/my_bot_esp32/my_bot_ws/build/gas_concentration', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'ros2'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ros2'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('OLDPWD', '/home/ros2'), ('TERM_PROGRAM_VERSION', '1.86.2'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '2192'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ros2'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/ros2/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ros2:@/tmp/.ICE-unix/1973,unix/ros2:/tmp/.ICE-unix/1973'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/b7d8b6c8_f037_4879_bb7c_34830c2d07b9'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.0D8FO3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-058c06af4d.sock'), ('GNOME_TERMINAL_SERVICE', ':1.124'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ros2/my_bot/my_bot_esp32/my_bot_ws/build/gas_concentration'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.025415] (oled_interface) JobProgress: {'identifier': 'oled_interface', 'progress': 'cmake'}
+[0.026119] (oled_interface) JobProgress: {'identifier': 'oled_interface', 'progress': 'build'}
+[0.026602] (oled_interface) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ros2/my_bot/my_bot_esp32/my_bot_ws/build/oled_interface', '--', '-j4', '-l4'], 'cwd': '/home/ros2/my_bot/my_bot_esp32/my_bot_ws/build/oled_interface', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'ros2'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ros2'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('OLDPWD', '/home/ros2'), ('TERM_PROGRAM_VERSION', '1.86.2'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '2192'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ros2'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/ros2/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ros2:@/tmp/.ICE-unix/1973,unix/ros2:/tmp/.ICE-unix/1973'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/b7d8b6c8_f037_4879_bb7c_34830c2d07b9'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.0D8FO3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-058c06af4d.sock'), ('GNOME_TERMINAL_SERVICE', ':1.124'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ros2/my_bot/my_bot_esp32/my_bot_ws/build/oled_interface'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.035059] (temperature) JobProgress: {'identifier': 'temperature', 'progress': 'cmake'}
+[0.035168] (temperature) JobProgress: {'identifier': 'temperature', 'progress': 'build'}
+[0.035642] (temperature) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ros2/my_bot/my_bot_esp32/my_bot_ws/build/temperature', '--', '-j4', '-l4'], 'cwd': '/home/ros2/my_bot/my_bot_esp32/my_bot_ws/build/temperature', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'ros2'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ros2'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('OLDPWD', '/home/ros2'), ('TERM_PROGRAM_VERSION', '1.86.2'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '2192'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ros2'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/ros2/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ros2:@/tmp/.ICE-unix/1973,unix/ros2:/tmp/.ICE-unix/1973'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/b7d8b6c8_f037_4879_bb7c_34830c2d07b9'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.0D8FO3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-058c06af4d.sock'), ('GNOME_TERMINAL_SERVICE', ':1.124'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ros2/my_bot/my_bot_esp32/my_bot_ws/build/temperature'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.045721] (ultrasonic_distance) JobProgress: {'identifier': 'ultrasonic_distance', 'progress': 'cmake'}
+[0.045792] (ultrasonic_distance) Command: {'cmd': ['/usr/bin/cmake', '/home/ros2/my_bot/my_bot_esp32/my_bot_ws/extra_packages/ultrasonic_distance', '-DCMAKE_INSTALL_PREFIX=/home/ros2/my_bot/my_bot_esp32/my_bot_ws/install/ultrasonic_distance'], 'cwd': '/home/ros2/my_bot/my_bot_esp32/my_bot_ws/build/ultrasonic_distance', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'ros2'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ros2'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('OLDPWD', '/home/ros2'), ('TERM_PROGRAM_VERSION', '1.86.2'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '2192'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ros2'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/ros2/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ros2:@/tmp/.ICE-unix/1973,unix/ros2:/tmp/.ICE-unix/1973'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/b7d8b6c8_f037_4879_bb7c_34830c2d07b9'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.0D8FO3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-058c06af4d.sock'), ('GNOME_TERMINAL_SERVICE', ':1.124'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ros2/my_bot/my_bot_esp32/my_bot_ws/build/ultrasonic_distance'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.056543] (ultrasonic_distance) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.074353] (gas_concentration) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[0.100727] (temperature) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[0.100948] (-) TimerEvent: {}
+[0.101062] (oled_interface) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[0.107184] (temperature) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[0.111252] (gas_concentration) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[0.111727] (oled_interface) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[0.141097] (gas_concentration) StdoutLine: {'line': b'[  5%] Built target ament_cmake_python_copy_gas_concentration\n'}
+[0.143443] (temperature) StdoutLine: {'line': b'[  6%] Built target ament_cmake_python_copy_temperature\n'}
+[0.145170] (oled_interface) StdoutLine: {'line': b'[  6%] Built target ament_cmake_python_copy_oled_interface\n'}
+[0.202806] (-) TimerEvent: {}
+[0.304492] (-) TimerEvent: {}
+[0.408929] (-) TimerEvent: {}
+[0.422479] (ultrasonic_distance) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.430179] (ultrasonic_distance) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.442774] (ultrasonic_distance) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.512153] (-) TimerEvent: {}
+[0.530861] (ultrasonic_distance) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.601692] (oled_interface) StdoutLine: {'line': b'[  6%] Built target oled_interface__cpp\n'}
+[0.613407] (-) TimerEvent: {}
+[0.628921] (oled_interface) StdoutLine: {'line': b'[  9%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[0.662366] (oled_interface) StdoutLine: {'line': b'[ 12%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[0.717392] (-) TimerEvent: {}
+[0.838020] (-) TimerEvent: {}
+[0.895463] (oled_interface) StdoutLine: {'line': b'running egg_info\n'}
+[0.895729] (oled_interface) StdoutLine: {'line': b'creating oled_interface.egg-info\n'}
+[0.895807] (oled_interface) StdoutLine: {'line': b'writing oled_interface.egg-info/PKG-INFO\n'}
+[0.895861] (oled_interface) StdoutLine: {'line': b'writing dependency_links to oled_interface.egg-info/dependency_links.txt\n'}
+[0.895911] (oled_interface) StdoutLine: {'line': b'writing top-level names to oled_interface.egg-info/top_level.txt\n'}
+[0.895955] (oled_interface) StdoutLine: {'line': b"writing manifest file 'oled_interface.egg-info/SOURCES.txt'\n"}
+[0.905430] (oled_interface) StdoutLine: {'line': b"reading manifest file 'oled_interface.egg-info/SOURCES.txt'\n"}
+[0.905607] (oled_interface) StdoutLine: {'line': b"writing manifest file 'oled_interface.egg-info/SOURCES.txt'\n"}
+[0.939629] (-) TimerEvent: {}
+[0.945768] (ultrasonic_distance) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[0.945947] (ultrasonic_distance) StdoutLine: {'line': b'See also "/home/ros2/my_bot/my_bot_esp32/my_bot_ws/build/ultrasonic_distance/CMakeFiles/CMakeOutput.log".\n'}
+[0.947682] (ultrasonic_distance) StderrLine: {'line': b'\x1b[31mCMake Error at /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:162 (message):\n'}
+[0.947821] (ultrasonic_distance) StderrLine: {'line': b"  rosidl_generate_interfaces() the passed dependency 'builtin_interfaces' has\n"}
+[0.947922] (ultrasonic_distance) StderrLine: {'line': b'  not been found before using find_package()\n'}
+[0.947990] (ultrasonic_distance) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[0.948038] (ultrasonic_distance) StderrLine: {'line': b'  CMakeLists.txt:15 (rosidl_generate_interfaces)\n'}
+[0.948082] (ultrasonic_distance) StderrLine: {'line': b'\n'}
+[0.948128] (ultrasonic_distance) StderrLine: {'line': b'\x1b[0m\n'}
+[0.975482] (ultrasonic_distance) CommandEnded: {'returncode': 1}
+[0.978914] (oled_interface) StdoutLine: {'line': b'[ 12%] Built target ament_cmake_python_build_oled_interface_egg\n'}
+[0.997544] (oled_interface) StdoutLine: {'line': b'[ 16%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[1.030106] (ultrasonic_distance) JobEnded: {'identifier': 'ultrasonic_distance', 'rc': 1}
+[1.042211] (-) TimerEvent: {}
+[1.078416] (gas_concentration) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding C object CMakeFiles/gas_concentration__rosidl_generator_c.dir/rosidl_generator_c/gas_concentration/msg/detail/mq7message__functions.c.o\x1b[0m\n'}
+[1.078592] (gas_concentration) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/gas_concentration__rosidl_generator_c.dir/rosidl_generator_c/gas_concentration/msg/detail/mq2message__functions.c.o\x1b[0m\n'}
+[1.100375] (temperature) StdoutLine: {'line': b'[  6%] Built target temperature__cpp\n'}
+[1.106634] (oled_interface) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding C object CMakeFiles/oled_interface__rosidl_generator_c.dir/rosidl_generator_c/oled_interface/srv/detail/oled_control__functions.c.o\x1b[0m\n'}
+[1.107841] (gas_concentration) StdoutLine: {'line': b'running egg_info\n'}
+[1.112131] (gas_concentration) StdoutLine: {'line': b'creating gas_concentration.egg-info\n'}
+[1.116003] (gas_concentration) StdoutLine: {'line': b'writing gas_concentration.egg-info/PKG-INFO\n'}
+[1.116226] (gas_concentration) StdoutLine: {'line': b'writing dependency_links to gas_concentration.egg-info/dependency_links.txt\n'}
+[1.116374] (gas_concentration) StdoutLine: {'line': b'writing top-level names to gas_concentration.egg-info/top_level.txt\n'}
+[1.119722] (gas_concentration) StdoutLine: {'line': b"writing manifest file 'gas_concentration.egg-info/SOURCES.txt'\n"}
+[1.128299] (temperature) StdoutLine: {'line': b'[  9%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[1.138447] (gas_concentration) StdoutLine: {'line': b"reading manifest file 'gas_concentration.egg-info/SOURCES.txt'\n"}
+[1.138618] (gas_concentration) StdoutLine: {'line': b"writing manifest file 'gas_concentration.egg-info/SOURCES.txt'\n"}
+[1.144904] (-) TimerEvent: {}
+[1.149943] (temperature) StdoutLine: {'line': b'running egg_info\n'}
+[1.150121] (temperature) StdoutLine: {'line': b'[ 12%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[1.163487] (temperature) StdoutLine: {'line': b'creating temperature.egg-info\n'}
+[1.163729] (temperature) StdoutLine: {'line': b'writing temperature.egg-info/PKG-INFO\n'}
+[1.163798] (temperature) StdoutLine: {'line': b'writing dependency_links to temperature.egg-info/dependency_links.txt\n'}
+[1.163851] (temperature) StdoutLine: {'line': b'writing top-level names to temperature.egg-info/top_level.txt\n'}
+[1.163901] (temperature) StdoutLine: {'line': b"writing manifest file 'temperature.egg-info/SOURCES.txt'\n"}
+[1.176691] (temperature) StdoutLine: {'line': b"reading manifest file 'temperature.egg-info/SOURCES.txt'\n"}
+[1.182956] (temperature) StdoutLine: {'line': b"writing manifest file 'temperature.egg-info/SOURCES.txt'\n"}
+[1.183199] (temperature) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object CMakeFiles/temperature__rosidl_generator_c.dir/rosidl_generator_c/temperature/msg/detail/temperature__functions.c.o\x1b[0m\n'}
+[1.248474] (-) TimerEvent: {}
+[1.273387] (gas_concentration) StdoutLine: {'line': b'[ 12%] \x1b[32m\x1b[1mLinking C shared library libgas_concentration__rosidl_generator_c.so\x1b[0m\n'}
+[1.290107] (oled_interface) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding CXX object CMakeFiles/oled_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/oled_interface/srv/oled_control__type_support.cpp.o\x1b[0m\n'}
+[1.302715] (oled_interface) StdoutLine: {'line': b'[ 25%] \x1b[32m\x1b[1mLinking C shared library liboled_interface__rosidl_generator_c.so\x1b[0m\n'}
+[1.330019] (gas_concentration) StdoutLine: {'line': b'[ 12%] Built target ament_cmake_python_build_gas_concentration_egg\n'}
+[1.352675] (-) TimerEvent: {}
+[1.367137] (temperature) StdoutLine: {'line': b'[ 16%] Built target ament_cmake_python_build_temperature_egg\n'}
+[1.369232] (temperature) StdoutLine: {'line': b'[ 19%] \x1b[32m\x1b[1mLinking C shared library libtemperature__rosidl_generator_c.so\x1b[0m\n'}
+[1.377218] (gas_concentration) StdoutLine: {'line': b'[ 12%] Built target gas_concentration__rosidl_generator_c\n'}
+[1.390876] (temperature) StdoutLine: {'line': b'[ 22%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[1.401181] (gas_concentration) StdoutLine: {'line': b'[ 15%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[1.402428] (gas_concentration) StdoutLine: {'line': b'[ 17%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[1.411058] (gas_concentration) StdoutLine: {'line': b'[ 20%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[1.422322] (gas_concentration) StdoutLine: {'line': b'[ 20%] Built target gas_concentration__cpp\n'}
+[1.448269] (oled_interface) StdoutLine: {'line': b'[ 25%] Built target oled_interface__rosidl_generator_c\n'}
+[1.452887] (-) TimerEvent: {}
+[1.454459] (gas_concentration) StdoutLine: {'line': b'[ 23%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[1.489161] (oled_interface) StdoutLine: {'line': b'[ 29%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[1.537546] (temperature) StdoutLine: {'line': b'[ 22%] Built target temperature__rosidl_generator_c\n'}
+[1.558236] (-) TimerEvent: {}
+[1.586993] (oled_interface) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding CXX object CMakeFiles/oled_interface__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/oled_interface/srv/detail/oled_control__type_support.cpp.o\x1b[0m\n'}
+[1.594968] (temperature) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[1.662822] (-) TimerEvent: {}
+[1.743117] (oled_interface) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/oled_interface__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/oled_interface/srv/detail/dds_fastrtps/oled_control__type_support.cpp.o\x1b[0m\n'}
+[1.762997] (-) TimerEvent: {}
+[1.863391] (-) TimerEvent: {}
+[1.966132] (-) TimerEvent: {}
+[2.025094] (temperature) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/temperature__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/temperature/msg/temperature__type_support.cpp.o\x1b[0m\n'}
+[2.034316] (temperature) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding CXX object CMakeFiles/temperature__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/temperature/msg/detail/dds_fastrtps/temperature__type_support.cpp.o\x1b[0m\n'}
+[2.067922] (-) TimerEvent: {}
+[2.170631] (-) TimerEvent: {}
+[2.201533] (temperature) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/temperature__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/temperature/msg/detail/temperature__type_support.cpp.o\x1b[0m\n'}
+[2.226113] (oled_interface) StdoutLine: {'line': b'[ 38%] \x1b[32m\x1b[1mLinking CXX shared library liboled_interface__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[2.270886] (-) TimerEvent: {}
+[2.344251] (gas_concentration) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/gas_concentration__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/gas_concentration/msg/detail/mq7message__type_support_c.cpp.o\x1b[0m\n'}
+[2.346302] (gas_concentration) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding C object CMakeFiles/gas_concentration__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/gas_concentration/msg/detail/mq7message__type_support.c.o\x1b[0m\n'}
+[2.372653] (-) TimerEvent: {}
+[2.434330] (oled_interface) StdoutLine: {'line': b'[ 38%] Built target oled_interface__rosidl_typesupport_cpp\n'}
+[2.459759] (oled_interface) StdoutLine: {'line': b'[ 41%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[2.475573] (oled_interface) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/oled_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/oled_interface/srv/detail/oled_control__type_support_c.cpp.o\x1b[0m\n'}
+[2.475757] (-) TimerEvent: {}
+[2.481522] (gas_concentration) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding C object CMakeFiles/gas_concentration__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/gas_concentration/msg/detail/mq2message__type_support.c.o\x1b[0m\n'}
+[2.487113] (gas_concentration) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/gas_concentration__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/gas_concentration/msg/mq7message__type_support.cpp.o\x1b[0m\n'}
+[2.491692] (gas_concentration) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/gas_concentration__rosidl_typesupport_c.dir/rosidl_typesupport_c/gas_concentration/msg/mq7message__type_support.cpp.o\x1b[0m\n'}
+[2.523779] (temperature) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/temperature__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/temperature/msg/detail/temperature__type_support_c.cpp.o\x1b[0m\n'}
+[2.576077] (-) TimerEvent: {}
+[2.584207] (gas_concentration) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/gas_concentration__rosidl_typesupport_c.dir/rosidl_typesupport_c/gas_concentration/msg/mq2message__type_support.cpp.o\x1b[0m\n'}
+[2.610306] (gas_concentration) StdoutLine: {'line': b'[ 41%] \x1b[32m\x1b[1mLinking C shared library libgas_concentration__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[2.677202] (-) TimerEvent: {}
+[2.691165] (gas_concentration) StdoutLine: {'line': b'[ 43%] \x1b[32m\x1b[1mLinking CXX shared library libgas_concentration__rosidl_typesupport_c.so\x1b[0m\n'}
+[2.726171] (gas_concentration) StdoutLine: {'line': b'[ 43%] Built target gas_concentration__rosidl_typesupport_introspection_c\n'}
+[2.770891] (gas_concentration) StdoutLine: {'line': b'[ 46%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[2.781072] (-) TimerEvent: {}
+[2.880207] (gas_concentration) StdoutLine: {'line': b'[ 46%] Built target gas_concentration__rosidl_typesupport_c\n'}
+[2.881270] (-) TimerEvent: {}
+[2.927122] (gas_concentration) StdoutLine: {'line': b'[ 48%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[2.982651] (-) TimerEvent: {}
+[3.087475] (-) TimerEvent: {}
+[3.164601] (oled_interface) StdoutLine: {'line': b'[ 48%] \x1b[32m\x1b[1mLinking CXX shared library liboled_interface__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[3.172037] (oled_interface) StdoutLine: {'line': b'[ 51%] \x1b[32m\x1b[1mLinking CXX shared library liboled_interface__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[3.187923] (-) TimerEvent: {}
+[3.276152] (temperature) StdoutLine: {'line': b'[ 41%] \x1b[32m\x1b[1mLinking CXX shared library libtemperature__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[3.276415] (oled_interface) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding C object CMakeFiles/oled_interface__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/oled_interface/srv/detail/oled_control__type_support.c.o\x1b[0m\n'}
+[3.289929] (-) TimerEvent: {}
+[3.293217] (temperature) StdoutLine: {'line': b'[ 45%] \x1b[32m\x1b[1mLinking CXX shared library libtemperature__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[3.393220] (-) TimerEvent: {}
+[3.442719] (oled_interface) StdoutLine: {'line': b'[ 58%] \x1b[32m\x1b[1mLinking C shared library liboled_interface__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[3.472728] (temperature) StdoutLine: {'line': b'[ 45%] Built target temperature__rosidl_typesupport_cpp\n'}
+[3.483774] (oled_interface) StdoutLine: {'line': b'[ 58%] Built target oled_interface__rosidl_typesupport_introspection_cpp\n'}
+[3.494762] (-) TimerEvent: {}
+[3.513452] (temperature) StdoutLine: {'line': b'[ 48%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[3.532139] (oled_interface) StdoutLine: {'line': b'[ 61%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[3.547714] (gas_concentration) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/gas_concentration__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/gas_concentration/msg/mq2message__type_support.cpp.o\x1b[0m\n'}
+[3.550264] (oled_interface) StdoutLine: {'line': b'[ 61%] Built target oled_interface__rosidl_typesupport_introspection_c\n'}
+[3.585758] (oled_interface) StdoutLine: {'line': b'[ 61%] Built target oled_interface__rosidl_typesupport_fastrtps_cpp\n'}
+[3.586515] (temperature) StdoutLine: {'line': b'[ 48%] Built target temperature__rosidl_typesupport_fastrtps_cpp\n'}
+[3.596330] (-) TimerEvent: {}
+[3.628018] (temperature) StdoutLine: {'line': b'[ 51%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[3.699346] (-) TimerEvent: {}
+[3.710877] (oled_interface) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking CXX shared library liboled_interface__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[3.724506] (gas_concentration) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding CXX object CMakeFiles/gas_concentration__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/gas_concentration/msg/detail/mq2message__type_support_c.cpp.o\x1b[0m\n'}
+[3.733505] (temperature) StdoutLine: {'line': b'[ 54%] \x1b[32m\x1b[1mLinking CXX shared library libtemperature__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[3.754816] (temperature) StdoutLine: {'line': b'[ 58%] \x1b[32m\x1b[1mLinking CXX shared library libtemperature__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[3.795832] (gas_concentration) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding CXX object CMakeFiles/gas_concentration__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/gas_concentration/msg/detail/mq7message__type_support.cpp.o\x1b[0m\n'}
+[3.799677] (-) TimerEvent: {}
+[3.903337] (-) TimerEvent: {}
+[3.939651] (temperature) StdoutLine: {'line': b'[ 58%] Built target temperature__rosidl_typesupport_introspection_cpp\n'}
+[3.983382] (gas_concentration) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding CXX object CMakeFiles/gas_concentration__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/gas_concentration/msg/detail/dds_fastrtps/mq7message__type_support.cpp.o\x1b[0m\n'}
+[4.001048] (oled_interface) StdoutLine: {'line': b'[ 64%] Built target oled_interface__rosidl_typesupport_fastrtps_c\n'}
+[4.008393] (-) TimerEvent: {}
+[4.009592] (temperature) StdoutLine: {'line': b'[ 58%] Built target temperature__rosidl_typesupport_fastrtps_c\n'}
+[4.110227] (-) TimerEvent: {}
+[4.123662] (temperature) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding C object CMakeFiles/temperature__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/temperature/msg/detail/temperature__type_support.c.o\x1b[0m\n'}
+[4.210991] (-) TimerEvent: {}
+[4.223351] (gas_concentration) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking CXX shared library libgas_concentration__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[4.233701] (temperature) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/temperature__rosidl_typesupport_c.dir/rosidl_typesupport_c/temperature/msg/temperature__type_support.cpp.o\x1b[0m\n'}
+[4.239545] (oled_interface) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding CXX object CMakeFiles/oled_interface__rosidl_typesupport_c.dir/rosidl_typesupport_c/oled_interface/srv/oled_control__type_support.cpp.o\x1b[0m\n'}
+[4.247262] (temperature) StdoutLine: {'line': b'[ 67%] \x1b[32m\x1b[1mLinking C shared library libtemperature__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[4.312067] (-) TimerEvent: {}
+[4.316575] (gas_concentration) StdoutLine: {'line': b'[ 61%] Built target gas_concentration__rosidl_typesupport_cpp\n'}
+[4.341559] (gas_concentration) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/gas_concentration__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/gas_concentration/msg/detail/mq2message__type_support.cpp.o\x1b[0m\n'}
+[4.343603] (temperature) StdoutLine: {'line': b'[ 67%] Built target temperature__rosidl_typesupport_introspection_c\n'}
+[4.347723] (oled_interface) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX shared library liboled_interface__rosidl_typesupport_c.so\x1b[0m\n'}
+[4.353691] (temperature) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX shared library libtemperature__rosidl_typesupport_c.so\x1b[0m\n'}
+[4.412248] (-) TimerEvent: {}
+[4.437427] (temperature) StdoutLine: {'line': b'[ 70%] Built target temperature__rosidl_typesupport_c\n'}
+[4.463438] (oled_interface) StdoutLine: {'line': b'[ 70%] Built target oled_interface__rosidl_typesupport_c\n'}
+[4.476374] (temperature) StdoutLine: {'line': b'[ 70%] Built target temperature\n'}
+[4.512878] (-) TimerEvent: {}
+[4.518074] (oled_interface) StdoutLine: {'line': b'[ 70%] Built target oled_interface\n'}
+[4.532069] (temperature) StdoutLine: {'line': b'[ 74%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[4.564191] (oled_interface) StdoutLine: {'line': b'[ 74%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[4.614394] (-) TimerEvent: {}
+[4.622133] (gas_concentration) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking CXX shared library libgas_concentration__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[4.714779] (-) TimerEvent: {}
+[4.732873] (gas_concentration) StdoutLine: {'line': b'[ 66%] Built target gas_concentration__rosidl_typesupport_fastrtps_c\n'}
+[4.743597] (gas_concentration) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object CMakeFiles/gas_concentration__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/gas_concentration/msg/detail/dds_fastrtps/mq2message__type_support.cpp.o\x1b[0m\n'}
+[4.816049] (-) TimerEvent: {}
+[4.906348] (gas_concentration) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX shared library libgas_concentration__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[4.917916] (-) TimerEvent: {}
+[4.981306] (gas_concentration) StdoutLine: {'line': b'[ 71%] Built target gas_concentration__rosidl_typesupport_introspection_cpp\n'}
+[5.018270] (-) TimerEvent: {}
+[5.095251] (temperature) StdoutLine: {'line': b'[ 74%] Built target temperature__py\n'}
+[5.118379] (temperature) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding C object CMakeFiles/temperature__rosidl_generator_py.dir/rosidl_generator_py/temperature/msg/_temperature_s.c.o\x1b[0m\n'}
+[5.118602] (-) TimerEvent: {}
+[5.123163] (oled_interface) StdoutLine: {'line': b'[ 74%] Built target oled_interface__py\n'}
+[5.152390] (oled_interface) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding C object CMakeFiles/oled_interface__rosidl_generator_py.dir/rosidl_generator_py/oled_interface/srv/_oled_control_s.c.o\x1b[0m\n'}
+[5.176505] (gas_concentration) StdoutLine: {'line': b'[ 74%] \x1b[32m\x1b[1mLinking CXX shared library libgas_concentration__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[5.218854] (-) TimerEvent: {}
+[5.260974] (gas_concentration) StdoutLine: {'line': b'[ 74%] Built target gas_concentration__rosidl_typesupport_fastrtps_cpp\n'}
+[5.272162] (temperature) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/temperature/libtemperature__rosidl_generator_py.so\x1b[0m\n'}
+[5.274200] (oled_interface) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/oled_interface/liboled_interface__rosidl_generator_py.so\x1b[0m\n'}
+[5.279905] (gas_concentration) StdoutLine: {'line': b'[ 74%] Built target gas_concentration\n'}
+[5.306278] (gas_concentration) StdoutLine: {'line': b'[ 76%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[5.315236] (oled_interface) StdoutLine: {'line': b'[ 80%] Built target oled_interface__rosidl_generator_py\n'}
+[5.315442] (temperature) StdoutLine: {'line': b'[ 80%] Built target temperature__rosidl_generator_py\n'}
+[5.321916] (-) TimerEvent: {}
+[5.349032] (temperature) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object CMakeFiles/temperature__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/temperature/_temperature_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[5.352708] (oled_interface) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object CMakeFiles/oled_interface__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/oled_interface/_oled_interface_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[5.352949] (temperature) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/temperature__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/temperature/_temperature_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[5.353139] (oled_interface) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/oled_interface__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/oled_interface/_oled_interface_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[5.353230] (oled_interface) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/oled_interface__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/oled_interface/_oled_interface_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[5.354236] (temperature) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/temperature__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/temperature/_temperature_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[5.422526] (-) TimerEvent: {}
+[5.485561] (temperature) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/temperature/temperature_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[5.504347] (oled_interface) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/oled_interface/oled_interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[5.511367] (oled_interface) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/oled_interface/oled_interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[5.525125] (-) TimerEvent: {}
+[5.575962] (temperature) StdoutLine: {'line': b'[ 93%] Built target temperature__rosidl_typesupport_introspection_c__pyext\n'}
+[5.576213] (temperature) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/temperature/temperature_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[5.605370] (oled_interface) StdoutLine: {'line': b'[ 96%] Built target oled_interface__rosidl_typesupport_introspection_c__pyext\n'}
+[5.615323] (oled_interface) StdoutLine: {'line': b'[ 96%] Built target oled_interface__rosidl_typesupport_c__pyext\n'}
+[5.625629] (-) TimerEvent: {}
+[5.640024] (temperature) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/temperature/temperature_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[5.664076] (oled_interface) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/oled_interface/oled_interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[5.682662] (temperature) StdoutLine: {'line': b'[100%] Built target temperature__rosidl_typesupport_fastrtps_c__pyext\n'}
+[5.698946] (temperature) StdoutLine: {'line': b'[100%] Built target temperature__rosidl_typesupport_c__pyext\n'}
+[5.721012] (temperature) JobEnded: {'identifier': 'temperature', 'rc': 'SIGINT'}
+[5.721969] (oled_interface) StdoutLine: {'line': b'[100%] Built target oled_interface__rosidl_typesupport_fastrtps_c__pyext\n'}
+[5.725694] (-) TimerEvent: {}
+[5.735955] (oled_interface) JobEnded: {'identifier': 'oled_interface', 'rc': 'SIGINT'}
+[5.826137] (-) TimerEvent: {}
+[5.924494] (gas_concentration) StdoutLine: {'line': b'[ 76%] Built target gas_concentration__py\n'}
+[5.926334] (-) TimerEvent: {}
+[5.950595] (gas_concentration) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/gas_concentration__rosidl_generator_py.dir/rosidl_generator_py/gas_concentration/msg/_mq2message_s.c.o\x1b[0m\n'}
+[5.950816] (gas_concentration) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/gas_concentration__rosidl_generator_py.dir/rosidl_generator_py/gas_concentration/msg/_mq7message_s.c.o\x1b[0m\n'}
+[6.027561] (-) TimerEvent: {}
+[6.041146] (gas_concentration) StdoutLine: {'line': b'[ 84%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/gas_concentration/libgas_concentration__rosidl_generator_py.so\x1b[0m\n'}
+[6.082398] (gas_concentration) StdoutLine: {'line': b'[ 84%] Built target gas_concentration__rosidl_generator_py\n'}
+[6.103033] (gas_concentration) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/gas_concentration__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/gas_concentration/_gas_concentration_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[6.103253] (gas_concentration) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/gas_concentration__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/gas_concentration/_gas_concentration_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[6.103336] (gas_concentration) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding C object CMakeFiles/gas_concentration__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/gas_concentration/_gas_concentration_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[6.127919] (-) TimerEvent: {}
+[6.193353] (gas_concentration) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/gas_concentration/gas_concentration_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[6.193553] (gas_concentration) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/gas_concentration/gas_concentration_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[6.197746] (gas_concentration) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/gas_concentration/gas_concentration_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[6.228765] (-) TimerEvent: {}
+[6.229245] (gas_concentration) StdoutLine: {'line': b'[100%] Built target gas_concentration__rosidl_typesupport_c__pyext\n'}
+[6.233192] (gas_concentration) StdoutLine: {'line': b'[100%] Built target gas_concentration__rosidl_typesupport_fastrtps_c__pyext\n'}
+[6.239582] (gas_concentration) StdoutLine: {'line': b'[100%] Built target gas_concentration__rosidl_typesupport_introspection_c__pyext\n'}
+[6.253514] (gas_concentration) JobEnded: {'identifier': 'gas_concentration', 'rc': 'SIGINT'}
+[6.264704] (-) EventReactorShutdown: {}

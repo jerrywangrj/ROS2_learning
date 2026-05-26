@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "micro_ros_msgs__py",
+		"source" : "/home/ros2/my_bot/my_bot_pc/my_bot_ws/build/micro_ros_msgs/micro_ros_msgs__py"
+	}
+}
